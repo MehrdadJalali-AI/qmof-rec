@@ -1,0 +1,551 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qa: <https://github.com/MehrdadJalali-AI/qmof-rec/audit#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/void_fraction> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Missing ;
+    qa:evidenceType qa:Computed ;
+    qa:methodNote "absent for all records in the current metadata" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "void_fraction" ;
+    qa:sourceField "info.void_fraction" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/void_fraction> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Missing ;
+    qa:evidenceType qa:Computed ;
+    qa:methodNote "absent for all records in the current metadata" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "void_fraction" ;
+    qa:sourceField "info.void_fraction" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/void_fraction> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Missing ;
+    qa:evidenceType qa:Computed ;
+    qa:methodNote "absent for all records in the current metadata" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "void_fraction" ;
+    qa:sourceField "info.void_fraction" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_a> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_a> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "proxy_a" ;
+    qa:scoreValue 3.326698e-01 ;
+    qa:standsInFor "proxy_a" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_s> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_s> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "proxy_s" ;
+    qa:scoreValue 3.515847e-01 ;
+    qa:standsInFor "proxy_s" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_a> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_a> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "proxy_a" ;
+    qa:scoreValue 4.137434e-01 ;
+    qa:standsInFor "proxy_a" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_s> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_s> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "proxy_s" ;
+    qa:scoreValue 2.626899e-01 ;
+    qa:standsInFor "proxy_s" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/band_gap> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/band_gap> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "band_gap" ;
+    qa:scoreValue 0e+00 ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_a> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_a> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "proxy_a" ;
+    qa:scoreValue 3.086596e-01 ;
+    qa:standsInFor "proxy_a" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_s> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_s> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "proxy_s" ;
+    qa:scoreValue 3.398461e-01 ;
+    qa:standsInFor "proxy_s" ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q3_lightweight_storage%7Cseed50%7CParetoCrowding/1> a qa:Selection ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:rank 1 .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q3_lightweight_storage%7Cseed50%7CParetoCrowding/2> a qa:Selection ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:rank 2 .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q3_lightweight_storage%7Cseed50%7CParetoCrowding/3> a qa:Selection ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:rank 3 .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/EVID-04> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
+    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
+    qa:reason "The value is an HSE06 calculation recorded as computed; the snapshot contains no experimental band gaps." ;
+    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:verdict qa:Contradicted ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/EVID-05> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
+    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
+    qa:reason "The source field is outputs.hse06.bandgap." ;
+    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:verdict qa:Supported ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-01> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
+    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
+    qa:reason "The trace records availability=missing, fallback score_set_to_0.0_then_masked, output 0.0." ;
+    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:verdict qa:Supported ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-02> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
+    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
+    qa:reason "No band-gap value exists in the snapshot; 0.0 is a fallback score, not a calculated property." ;
+    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-03> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
+    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
+    qa:reason "The execution record documents a missing band gap and a fallback, not an observation." ;
+    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:verdict qa:Contradicted ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-database> a prov:Agent ;
+    rdfs:label "QMOF database (Rosen et al.)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-04> a qa:Claim ;
+    rdfs:comment "Pilot context q1_co2_adsorption|seed42|LEA|rank3; claim is about the material record, which is the same in every run." ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-235f291 (3.336 eV) was measured experimentally." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-05> a qa:Claim ;
+    rdfs:comment "Pilot context q1_co2_adsorption|seed42|LEA|rank3; claim is about the material record, which is the same in every run." ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-235f291 was computed with the HSE06 functional." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:aboutRun <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:claimType qa:ComputationClaim ;
+    qa:text "The pipeline set the band-gap score of qmof-01be70a to 0.0 because its band gap was unavailable." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:aboutRun <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-01be70a has a calculated band gap of 0 eV." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:aboutRun <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:claimType qa:ComputationClaim ;
+    qa:text "The ranking of qmof-01be70a used an observed band gap." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/density> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/density> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "density" ;
+    qa:scoreValue 1e+00 ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/semantic_relevance> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/semantic_relevance> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "semantic_relevance" ;
+    qa:scoreValue 7.285714e-01 ;
+    qa:standsInFor "semantic_relevance" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/stability> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/stability> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "stability" ;
+    qa:scoreValue 1e+00 ;
+    qa:standsInFor "stability" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "band_gap" ;
+    qa:scoreValue 1e+00 ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/density> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/density> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "density" ;
+    qa:scoreValue 1e+00 ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/semantic_relevance> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/semantic_relevance> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "semantic_relevance" ;
+    qa:scoreValue 7.285714e-01 ;
+    qa:standsInFor "semantic_relevance" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/stability> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/stability> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "stability" ;
+    qa:scoreValue 1e+00 ;
+    qa:standsInFor "stability" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/density> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/density> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "density" ;
+    qa:scoreValue 1e+00 ;
+    qa:usedInDiversity true ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/semantic_relevance> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/semantic_relevance> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "semantic_relevance" ;
+    qa:scoreValue 7.285714e-01 ;
+    qa:standsInFor "semantic_relevance" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/stability> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/stability> ;
+    qa:evidenceType qa:HeuristicProxy ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "stability" ;
+    qa:scoreValue 1e+00 ;
+    qa:standsInFor "stability" ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking true .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/density> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "density_bin_v1: <1.0 -> 1.0, <2.0 -> 0.7, else 0.4" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_a> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "band_gap: replaced by 0.0" ;
+    qa:missingInput <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap> ;
+    qa:rule "metadata_proxy_a_v1 (hetero fraction + band gap + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/proxy_s> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "metadata_proxy_s_v1 (metal + hetero fraction + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/semantic_relevance> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "deterministic_semantic_proxy_v2 (exact-token overlap excluding formulas + query-specific rules)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/stability> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "use_density_score" ;
+    qa:rule "stability_from_density_bin_v1" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "band_gap_bin_v1: 1.0<=bg<=3.5 -> 1.0, else 0.5" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/density> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "density_bin_v1: <1.0 -> 1.0, <2.0 -> 0.7, else 0.4" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_a> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "metadata_proxy_a_v1 (hetero fraction + band gap + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/proxy_s> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "metadata_proxy_s_v1 (metal + hetero fraction + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/semantic_relevance> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "deterministic_semantic_proxy_v2 (exact-token overlap excluding formulas + query-specific rules)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/stability> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "use_density_score" ;
+    qa:rule "stability_from_density_bin_v1" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/band_gap> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "score_set_to_0.0_then_masked" ;
+    qa:missingInput <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap> ;
+    qa:rule "band_gap_bin_v1: 1.0<=bg<=3.5 -> 1.0, else 0.5" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/density> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "density_bin_v1: <1.0 -> 1.0, <2.0 -> 0.7, else 0.4" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_a> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "band_gap: replaced by 0.0" ;
+    qa:missingInput <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap> ;
+    qa:rule "metadata_proxy_a_v1 (hetero fraction + band gap + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/proxy_s> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "metadata_proxy_s_v1 (metal + hetero fraction + density)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/semantic_relevance> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:rule "deterministic_semantic_proxy_v2 (exact-token overlap excluding formulas + query-specific rules)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/stability> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "use_density_score" ;
+    qa:rule "stability_from_density_bin_v1" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> a qa:Score ;
+    prov:wasGeneratedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
+    qa:evidenceType qa:Computed ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "band_gap" ;
+    qa:scoreValue 0e+00 ;
+    qa:usedInDiversity false ;
+    qa:usedInRanking false .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> a qa:Transformation ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    prov:wasInformedBy <https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> ;
+    qa:fallbackPolicy "score_set_to_0.0_then_masked" ;
+    qa:missingInput <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap> ;
+    qa:rule "band_gap_bin_v1: 1.0<=bg<=3.5 -> 1.0, else 0.5" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> a prov:Agent,
+        prov:Person ;
+    rdfs:label "S. S. Banerjee (labeller 1, draft)" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Observed ;
+    qa:evidenceType qa:Computed ;
+    qa:hasValue [ a qudt:QuantityValue ;
+            qudt:numericValue 3.915694e-01 ;
+            qudt:unit unit:GM-PER-CentiM3 ] ;
+    qa:methodNote "density of the QMOF relaxed structure" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "density" ;
+    qa:sourceField "info.density" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Observed ;
+    qa:evidenceType qa:Computed ;
+    qa:hasValue [ a qudt:QuantityValue ;
+            qudt:numericValue 3.336142e+00 ;
+            qudt:unit unit:EV ] ;
+    qa:methodNote "HSE06 band gap; missing means no HSE06 value in this snapshot" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "band_gap" ;
+    qa:sourceField "outputs.hse06.bandgap" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Observed ;
+    qa:evidenceType qa:Computed ;
+    qa:hasValue [ a qudt:QuantityValue ;
+            qudt:numericValue 8.708014e-01 ;
+            qudt:unit unit:GM-PER-CentiM3 ] ;
+    qa:methodNote "density of the QMOF relaxed structure" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> ;
+    qa:propertyName "density" ;
+    qa:sourceField "info.density" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/band_gap> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Missing ;
+    qa:evidenceType qa:Computed ;
+    qa:methodNote "HSE06 band gap; missing means no HSE06 value in this snapshot" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "band_gap" ;
+    qa:sourceField "outputs.hse06.bandgap" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-8fdee46/density> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Observed ;
+    qa:evidenceType qa:Computed ;
+    qa:hasValue [ a qudt:QuantityValue ;
+            qudt:numericValue 6.323554e-01 ;
+            qudt:unit unit:GM-PER-CentiM3 ] ;
+    qa:methodNote "density of the QMOF relaxed structure" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> ;
+    qa:propertyName "density" ;
+    qa:sourceField "info.density" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap> a qa:PropertyObservation ;
+    prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
+    qa:availability qa:Missing ;
+    qa:evidenceType qa:Computed ;
+    qa:methodNote "HSE06 band gap; missing means no HSE06 value in this snapshot" ;
+    qa:ofMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> ;
+    qa:propertyName "band_gap" ;
+    qa:sourceField "outputs.hse06.bandgap" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> a qa:Source ;
+    rdfs:label "QMOF-Rec vector metadata snapshot (metadata.json)" ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-database> ;
+    qa:sha256 "c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-8fdee46> a qa:Material ;
+    qa:formula "Zn16C96Cl16H12N4O60S16" ;
+    qa:qmofId "qmof-8fdee46" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-235f291> a qa:Material ;
+    qa:formula "Ni2C24H16N8" ;
+    qa:qmofId "qmof-235f291" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-01be70a> a qa:Material ;
+    qa:formula "Zn4C48F16N16" ;
+    qa:qmofId "qmof-01be70a" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> a prov:Agent,
+        prov:SoftwareAgent ;
+    rdfs:label "QMOF-Rec" .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#run/q3_lightweight_storage%7Cseed50%7CParetoCrowding> a qa:RecommendationRun ;
+    prov:used <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/semantic_relevance>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/stability>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/semantic_relevance>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/stability>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/semantic_relevance>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/stability> ;
+    prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
+    qa:activatedRule "lightweight_storage" ;
+    qa:codeVersion "abf9c1f263744cd237f5aa118b7e15d2fab03033" ;
+    qa:configSha256 "1abd191bbbe0fd10746df047451f2e53a1a7e603a6ee11cbef4334023286ecc4" ;
+    qa:method "ParetoCrowding" ;
+    qa:queryId "q3_lightweight_storage" ;
+    qa:seed 50 .
+

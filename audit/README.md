@@ -15,6 +15,8 @@ audit/
   schema/qmof_audit.ttl     vocabulary (PROV-O + QUDT + QMOF-Audit terms)
   schema/shapes.ttl         SHACL validation rules
   graph/build_graph.py      traces.jsonl -> RDF graph, validated with SHACL
+  graph/export_viewer.py    one run -> interactive HTML viewer + Turtle (with pilot claims)
+  examples/                 a small committed graph instance and its viewer
   pilot/build_pilot_set.py  regenerates the 40-case pilot set from frozen results
   pilot/pilot_cases.jsonl   cases, evidence pointers, labeller-1 draft verdicts
   pilot/pilot_blind.csv     the same cases without verdicts, for labeller 2
@@ -58,6 +60,27 @@ python3 audit/graph/build_graph.py OUTPUT_DIR/benchmark/execution_traces/traces.
 
 The graph is written only if it passes SHACL validation; the command prints
 its snapshot hash, which a `VerificationResult` records for replay.
+
+## Example graph instance and viewer
+
+`audit/examples/` holds a small, real instance of the graph: the top 3 picks of
+`q3_lightweight_storage|seed50|ParetoCrowding` (qmof-8fdee46, qmof-01be70a,
+qmof-235f291) plus pilot claims MISS-01..03 and EVID-04..05 with their
+VerificationResults (482 triples, SHACL-valid).
+
+- `graph_q3_seed50_ParetoCrowding_top3.ttl` is the Turtle. It loads in GraphDB, Protege, or Neo4j via neosemantics.
+- `QMOF_Audit_knowledge_graph.html` is a self-contained interactive viewer. Open it in a browser.
+
+The verdicts are labeller-1 draft labels from the pilot set, attributed to
+`qa:agent/labeller-1`; no automated verifier exists yet. Regenerate with:
+
+```bash
+python3 audit/graph/export_viewer.py OUTPUT_DIR/benchmark/execution_traces/traces.jsonl \
+    audit/examples/QMOF_Audit_knowledge_graph.html \
+    --ttl audit/examples/graph_q3_seed50_ParetoCrowding_top3.ttl \
+    --run "q3_lightweight_storage|seed50|ParetoCrowding" --top 3 \
+    --cases MISS-01,MISS-02,MISS-03,EVID-04,EVID-05
+```
 
 ## Pilot set and labelling protocol
 
