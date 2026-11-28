@@ -17,6 +17,12 @@ audit/
   graph/build_graph.py      traces.jsonl -> RDF graph, validated with SHACL
   graph/export_viewer.py    one run -> interactive HTML viewer + Turtle (with pilot claims)
   examples/                 a small committed graph instance and its viewer
+  verifier/claims.py        rule-based claim extraction (free text and QMOF-Rec templates)
+  verifier/evidence.py      evidence graph (traces + metadata + CIF density) and no-tracing ablation
+  verifier/verify.py        verifier rules: claim -> verdict, reason, inspected evidence
+  verifier/evaluate_pilot.py           pilot-set evaluation, with and without tracing
+  verifier/audit_template_explanations.py  verifies QMOF-Rec's own explanation strings
+  results/                  evaluation outputs and the evidence graph they were computed on
   pilot/build_pilot_set.py  regenerates the 40-case pilot set from frozen results
   pilot/pilot_cases.jsonl   cases, evidence pointers, labeller-1 draft verdicts
   pilot/pilot_blind.csv     the same cases without verdicts, for labeller 2
@@ -81,6 +87,40 @@ python3 audit/graph/export_viewer.py OUTPUT_DIR/benchmark/execution_traces/trace
     --run "q3_lightweight_storage|seed50|ParetoCrowding" --top 3 \
     --cases MISS-01,MISS-02,MISS-03,EVID-04,EVID-05
 ```
+
+## Verifier
+
+The verifier turns each claim into a structured frame (`claims.py`), checks it
+against the provenance graph through SPARQL lookups (`verify.py`), and writes a
+`qa:VerificationResult` with verdict, reason, inspected evidence, rule version
+and graph snapshot hash. Results pass `shapes.ttl`.
+
+```bash
+# pilot set (rebuilds audit/results/pilot_evidence_graph.ttl from traces; omit --traces to reuse it)
+python3 audit/verifier/evaluate_pilot.py --traces OUTPUT_DIR/benchmark/execution_traces/traces.jsonl
+# QMOF-Rec's own template explanations over every ranking (about 6 minutes)
+python3 audit/verifier/audit_template_explanations.py OUTPUT_DIR/benchmark/execution_traces/traces.jsonl
+```
+
+Current results (`audit/results/`):
+
+| | accuracy | macro-F1 | kappa | wrongly supported |
+| --- | --- | --- | --- | --- |
+| pilot set, with dependency tracing | 1.000 | 1.000 | 1.000 | 0 |
+| pilot set, without dependency tracing | 0.725 | 0.729 | 0.600 | 1 |
+
+Read these with care:
+
+- The extraction rules were written against the 40 pilot cases, and the reference labels are labeller 1's
+  drafts. The traced row is development-set agreement, not a held-out result. It becomes a real result once
+  labeller 2's labels are adjudicated and the verifier is run on claims it was not developed on.
+- The ablation keeps what QMOF-Rec's ranking outputs already expose (values, availability mask, scores,
+  ranks) and drops what tracing adds. Without tracing the verifier cannot check fallbacks or evidence types
+  (10 cases become insufficient evidence) and wrongly supports one claim (MISS-05: a masked band-gap score
+  presented as contributing to the ranking).
+- QMOF-Rec's own template explanations (9,994 claims over 700 rankings) are all supported, with and without
+  tracing: the templates are tied directly to the scores. The verifier's value is expected on free-text
+  (LLM) explanations, which are the next experiment.
 
 ## Pilot set and labelling protocol
 
