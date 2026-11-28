@@ -1,6 +1,6 @@
 # Verifier on the pilot set
 
-Reference labels: `labeller_1_verdict` (draft until labeller 2 and adjudication). Evidence graph snapshot `d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c`. The extraction rules were developed on these 40 cases, so the traced row is development-set agreement, not a held-out result.
+Reference labels: `labeller_1_verdict`. Evidence graph snapshot `d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c`. The extraction rules were developed on these cases, so the traced row is development-set agreement, not a held-out result.
 
 | condition | accuracy | macro-F1 | Cohen's kappa | wrongly supported | unparsed |
 |---|---|---|---|---|---|

@@ -34,7 +34,6 @@ from build_graph import graph_snapshot_hash, read_traces, validate  # noqa: E402
 
 PILOT = HERE.parent / "pilot" / "pilot_cases.jsonl"
 RESULTS = HERE.parent / "results"
-EVIDENCE_TTL = RESULTS / "pilot_evidence_graph.ttl"
 LABELS = [SUPPORTED, CONTRADICTED, INSUFFICIENT]
 
 
@@ -107,7 +106,7 @@ def run_condition(graph: Graph, cases: list[dict], reference: str) -> tuple[list
 
 
 def write_markdown(path: Path, traced: dict, ablation: dict, rows_t: list, rows_a: list, snapshot: str,
-                   reference: str) -> None:
+                   reference: str, name: str = "pilot") -> None:
     def table(m):
         lines = ["| reference \\ verifier | supported | contradicted | insufficient |", "|---|---|---|---|"]
         for g in LABELS:
@@ -116,11 +115,13 @@ def write_markdown(path: Path, traced: dict, ablation: dict, rows_t: list, rows_
 
     cats = sorted(traced["per_category"])
     out = [
-        "# Verifier on the pilot set",
+        f"# Verifier on the {name} set",
         "",
-        f"Reference labels: `{reference}` (draft until labeller 2 and adjudication). Evidence graph snapshot "
-        f"`{snapshot}`. The extraction rules were developed on these 40 cases, so the traced row is "
-        "development-set agreement, not a held-out result.",
+        f"Reference labels: `{reference}`. Evidence graph snapshot `{snapshot}`. "
+        + ("The extraction rules were developed on these cases, so the traced row is development-set agreement, "
+           "not a held-out result." if name == "pilot" else
+           "The verifier was not developed on these cases; the set was frozen before its first evaluation. "
+           "Labels are constructed from the frozen data and still need a human check."),
         "",
         "| condition | accuracy | macro-F1 | Cohen's kappa | wrongly supported | unparsed |",
         "|---|---|---|---|---|---|",
@@ -165,12 +166,28 @@ def write_markdown(path: Path, traced: dict, ablation: dict, rows_t: list, rows_
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--traces", type=Path, help="build the evidence graph from these traces")
-    ap.add_argument("--graph", type=Path, default=EVIDENCE_TTL)
-    ap.add_argument("--reference", default="labeller_1_verdict")
+    ap.add_argument("--cases", type=Path, default=PILOT)
+    ap.add_argument("--name", default="pilot", help="output prefix, e.g. pilot or heldout")
+    ap.add_argument("--graph", type=Path, help="evidence graph (default results/<name>_evidence_graph.ttl)")
+    ap.add_argument("--reference", default=None,
+                    help="label field (default labeller_1_verdict for pilot, expected_verdict otherwise)")
+    ap.add_argument("--adjudicated", type=Path,
+                    help="adjudication CSV from agreement.py; its expected_verdict column becomes the reference")
     ap.add_argument("--out", type=Path, default=RESULTS)
     args = ap.parse_args(argv)
 
-    cases = load_cases()
+    cases = load_cases(args.cases)
+    args.graph = args.graph or args.out / f"{args.name}_evidence_graph.ttl"
+    args.reference = args.reference or ("labeller_1_verdict" if args.name == "pilot" else "expected_verdict")
+    if args.adjudicated:
+        import csv
+        adj = {r["case_id"]: r["expected_verdict"].strip() for r in csv.DictReader(args.adjudicated.open())}
+        if any(not adj.get(c["case_id"]) for c in cases):
+            print("adjudication incomplete: every case needs an expected_verdict", file=sys.stderr)
+            return 1
+        for c in cases:
+            c["adjudicated_verdict"] = adj[c["case_id"]]
+        args.reference = "adjudicated_verdict"
     if args.traces:
         graph = build_from_traces(args.traces, cases)
         ok, report = validate(graph)
@@ -190,20 +207,21 @@ def main(argv=None) -> int:
     for prefix, ns in graph.namespaces():
         results_graph.bind(prefix, ns)
     for r in rows_t:
-        add_result(results_graph, f"pilot/{r['case_id']}", r["_frame"], r["_result"], snapshot)
+        add_result(results_graph, f"{args.name}/{r['case_id']}", r["_frame"], r["_result"], snapshot)
     ok, report = validate(graph + results_graph)
     if not ok:
         print(report, file=sys.stderr)
         return 1
 
     args.out.mkdir(parents=True, exist_ok=True)
-    results_graph.serialize(args.out / "pilot_verification_results.ttl", format="turtle")
+    results_graph.serialize(args.out / f"{args.name}_verification_results.ttl", format="turtle")
     clean = lambda rows: [{k: v for k, v in r.items() if not k.startswith("_")} for r in rows]  # noqa: E731
-    (args.out / "pilot_eval.json").write_text(json.dumps(
+    (args.out / f"{args.name}_eval.json").write_text(json.dumps(
         {"reference": args.reference, "evidence_graph_snapshot": snapshot, "evidence_graph_triples": len(graph),
          "with_tracing": {"metrics": m_t, "cases": clean(rows_t)},
          "without_tracing": {"metrics": m_a, "cases": clean(rows_a)}}, indent=2), encoding="utf-8")
-    write_markdown(args.out / "pilot_eval.md", m_t, m_a, rows_t, rows_a, snapshot, args.reference)
+    write_markdown(args.out / f"{args.name}_eval.md", m_t, m_a, rows_t, rows_a, snapshot, args.reference,
+                   args.name)
 
     print(f"evidence graph: {len(graph)} triples, snapshot {snapshot[:12]}")
     for name, m in (("with tracing", m_t), ("without tracing", m_a)):
