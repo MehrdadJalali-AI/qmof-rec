@@ -324,6 +324,17 @@ class Verifier:
                       f"{prop} = {obs.value} {obs.unit} is {'inside' if inside else 'outside'} {lo}-{hi}.",
                       "in_window", nodes)
 
+    def _v_below(self, f):
+        qid, prop = f.materials[0], f.prop
+        obs = self.obs(qid, prop)
+        if obs.effective != "Observed":
+            return Result(INSUFFICIENT, f"No {prop} value for {qid}.", "below", [n for n in [obs.node] if n])
+        unit = f.args.get("unit")
+        threshold = f.args["threshold"] * (TO_BASE[unit][1] if unit in TO_BASE else 1.0)
+        ok = obs.value < threshold
+        return Result(SUPPORTED if ok else CONTRADICTED, f"{prop} = {obs.value:.4g} {obs.unit}{self._untraced(obs)} "
+                      f"is {'below' if ok else 'not below'} {threshold:g}.", "below", [obs.node])
+
     def _v_compare(self, f):
         a, b = (self.obs(q, f.prop) for q in f.materials)
         nodes = [n for n in (a.node, b.node) if n]

@@ -83,11 +83,12 @@ def metrics(gold: list[str], pred: list[str]) -> dict:
             "kappa": cohen_kappa(gold, pred), "per_class": per, "confusion": conf}
 
 
-def run_condition(graph: Graph, cases: list[dict], reference: str) -> tuple[list[dict], dict]:
+def run_condition(graph: Graph, cases: list[dict], reference: str,
+                  frames: dict | None = None) -> tuple[list[dict], dict]:
     verifier = Verifier(graph)
     rows = []
     for c in cases:
-        frame = extract(c["claim"], c.get("context"))
+        frame = frames[c["case_id"]] if frames else extract(c["claim"], c.get("context"))
         res = verifier.verify(frame)
         rows.append({"case_id": c["case_id"], "category": c["category"], "claim": c["claim"],
                      "frame": frame.kind, "reference": c[reference], "verdict": res.verdict,
@@ -173,8 +174,21 @@ def main(argv=None) -> int:
                     help="label field (default labeller_1_verdict for pilot, expected_verdict otherwise)")
     ap.add_argument("--adjudicated", type=Path,
                     help="adjudication CSV from agreement.py; its expected_verdict column becomes the reference")
+    ap.add_argument("--frames", type=Path,
+                    help="use these hand-written frames instead of the extractor (oracle extraction)")
+    ap.add_argument("--extractor", choices=["rules", "llm"], default="rules")
+    ap.add_argument("--provider", default="openai", help="LLM provider for --extractor llm")
+    ap.add_argument("--model")
     ap.add_argument("--out", type=Path, default=RESULTS)
     args = ap.parse_args(argv)
+    frames = None
+    if args.frames:
+        from claims import ClaimFrame
+        frames = {}
+        for line in args.frames.open(encoding="utf-8"):
+            d = json.loads(line)
+            cid = d.pop("case_id")
+            frames[cid] = ClaimFrame(**d)
 
     cases = load_cases(args.cases)
     args.graph = args.graph or args.out / f"{args.name}_evidence_graph.ttl"
@@ -199,8 +213,21 @@ def main(argv=None) -> int:
     graph = Graph().parse(args.graph)  # always evaluate the file, so the snapshot hash is the file's
     snapshot = graph_snapshot_hash(graph)
 
-    rows_t, m_t = run_condition(graph, cases, args.reference)
-    rows_a, m_a = run_condition(strip_tracing(graph), cases, args.reference)
+    if args.extractor == "llm" and frames is None:
+        sys.path.insert(0, str(HERE.parent / "llm"))
+        from extract_llm import extract_llm
+        from providers import CachedLLM, make_provider
+        provider = make_provider(args.provider, args.model)
+        llm = CachedLLM(provider, args.out / "llm" / f"cache_{provider.name}.jsonl")
+        frames = {}
+        for c in cases:
+            got = extract_llm(llm, c["claim"], "|".join(c["context"].split("|")[:3]) if c.get("context") else None)
+            # a pilot claim is one statement; keep the first frame (several frames: score the first, note it)
+            frames[c["case_id"]] = got[0] if got else extract("")
+            frames[c["case_id"]].text = c["claim"]
+        print(f"LLM extraction ({provider.name} {provider.model}): {llm.calls} calls, {llm.hits} cached")
+    rows_t, m_t = run_condition(graph, cases, args.reference, frames)
+    rows_a, m_a = run_condition(strip_tracing(graph), cases, args.reference, frames)
 
     # write the traced verdicts back as VerificationResults and validate them
     results_graph = Graph()

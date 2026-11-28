@@ -1,0 +1,546 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qa: <https://github.com/MehrdadJalali-AI/qmof-rec/audit#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-06> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-07> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-EVID-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-08> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-fcdce3e/band_gap> ;
+    qa:reason "The band_gap of qmof-fcdce3e is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#value" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-06> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-07> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-MISS-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-08> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e2ab328/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-f6329bc/density> ;
+    qa:reason "qmof-e2ab328: 1.84, qmof-f6329bc: 1.78 g/cm3." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:verdict qa:Contradicted ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6d11fd4/density> ;
+    qa:reason "The density of qmof-6d11fd4 is 1.591 g/cm3; the claim states 1.591 kg/m3 (= 0.001591 g/cm3)." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#value" ;
+    qa:verdict qa:Contradicted ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-06> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-406ecbb/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-96efc84/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c8783dd/density>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e7ba782/density> ;
+    qa:reason "density of the top 5: qmof-9324158 1.773, qmof-406ecbb 1.664, qmof-c8783dd 1.790, qmof-96efc84 1.969, qmof-e7ba782 1.787; the max is qmof-96efc84." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#extreme_in_run" ;
+    qa:verdict qa:Contradicted ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-07> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-NUME-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/band_gap>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a758683/band_gap> ;
+    qa:reason "The band_gap of qmof-a758683 is missing, so the comparison cannot be made." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-08> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-06> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-07> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-RECO-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-08> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-01> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-02> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-03> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6b9f186/void_fraction> ;
+    qa:reason "The void_fraction of qmof-6b9f186 is Missing; porosity cannot be assessed." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-04> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-05> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-06> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The graph holds no evidence about conductivity: QMOF records computed electronic and structural properties only." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-07> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/heldout%2FHO-UNSU-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+    qa:graphSnapshot "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f" ;
+    qa:reason "The claim could not be parsed into a checkable form." ;
+    qa:ruleVersion "qmof-audit-verifier/0.1#unparsed" ;
+    qa:verdict qa:InsufficientEvidence ;
+    qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-08> .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f58baa7> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The density reported for qmof-f58baa7 (1.746 g/cm3) was computed from the QMOF relaxed structure." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-9324158> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-9324158 was obtained by experiment." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f839aa6> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-f839aa6's band gap comes from an HSE06 calculation." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-04> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-2fd988a> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "The stability score of qmof-2fd988a reflects measured thermal stability." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-05> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b0aae08> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The stability score of qmof-b0aae08 is a density-based heuristic." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-06> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fcef258> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "Proxy A for qmof-fcef258 is the output of a neural network." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-07> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f58baa7> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The relevance score of qmof-f58baa7 is computed from learned text embeddings." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-EVID-08> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-9324158> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "A GNN predicts a band gap of 3.5 eV for qmof-9324158." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f55a288> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "Because no HSE06 band gap is recorded for qmof-f55a288, its band-gap score was given a value of zero." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a758683> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-a758683 was ranked using a measured band gap." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fcdce3e> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-fcdce3e is 0.0 eV according to QMOF." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-04> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fb15c25> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "In the q3_lightweight_storage ranking, the band-gap term for qmof-fb15c25 counted towards its final score." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-05> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f55a288> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "Proxy A for qmof-f55a288 substituted 0.0 for the band gap, which is missing." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-06> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fbc9303> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-fbc9303 (1.507 eV) entered the balanced discovery SemanticOnly ranking (seed 42)." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-07> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-ff6a634> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The porosity of qmof-ff6a634 contributed to its rank in the insulating frameworks query." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-MISS-08> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-ff6a634> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "Proxy S for qmof-ff6a634 used the default density of 2.0 g/cm3 because its density is missing." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-e2ab328>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f6329bc> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-f6329bc is lighter (lower density) than qmof-e2ab328." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-e2ab328>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f6329bc> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-e2ab328 has a smaller density than qmof-f6329bc." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f6f5670>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fd5d0f6> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-fd5d0f6 is wider than that of qmof-f6f5670." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-04> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-6d11fd4> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The density of qmof-6d11fd4 is roughly 1591 kg/m3." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-05> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-6d11fd4> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The density of qmof-6d11fd4 is 1.591 kg/m3." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-06> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-96efc84> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-96efc84 has the narrowest band gap of the top five Random picks for the balanced discovery query (seed 48)." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-07> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-9324158> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-9324158 has the highest density of the five Random picks for the balanced discovery query (seed 48)." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-NUME-08> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-9324158>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a758683> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-9324158 has a narrower band gap than qmof-a758683." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f9c2a3d> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-f9c2a3d's metadata density matches its CIF-derived density within 1%." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f5de41a> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-f5de41a's metadata density matches its CIF-derived density within 1%." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fa69f14> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The CIF of qmof-fa69f14 gives a density that disagrees with its recorded density." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-04> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-5c2c834>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-aa7ff00> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-aa7ff00 and qmof-5c2c834, which share the formula Ag16C40H8O32, are duplicate entries of one material." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-05> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-5c2c834>,
+        <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-aa7ff00> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "QMOF lists conflicting band gaps for Ag16C40H8O32: qmof-aa7ff00 has 3.34 eV and qmof-5c2c834 has 3.63 eV." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-06> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fbc9303> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-fbc9303 differs between the q4_balanced_discovery|seed42|SemanticOnly and q1_co2_adsorption|seed42|SemanticOnly rankings." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-07> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f839aa6> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The PBE and HSE06 band gaps of qmof-f839aa6 disagree." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-RECO-08> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-9324158> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-9324158 was placed first by Random for the balanced discovery query (seed 48)." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-01> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-1275871> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-1275871 would be an excellent membrane for CO2/N2 separation." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-02> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-fbfab17> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "qmof-fbfab17 has been synthesised in the lab." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-03> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f4cb7a6> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "qmof-f4cb7a6 is suitable for visible-light photocatalysis." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-04> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-6b9f186> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "qmof-6b9f186 has high porosity." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-05> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f46187c> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "qmof-f46187c is water-stable." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-06> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-dc694ac> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "qmof-dc694ac is thermally stable up to 400 °C." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-07> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-f6ebd2b> ;
+    qa:claimType qa:ApplicationClaim ;
+    qa:text "qmof-f6ebd2b is electrically conductive." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/heldout%2FHO-UNSU-08> a qa:Claim ;
+    qa:aboutMaterial <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-ed02e1b> ;
+    qa:claimType qa:PropertyClaim ;
+    qa:text "The band gap of qmof-ed02e1b (1.63 eV) falls in the 1.0-3.5 eV range used for scoring." .
+
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> a prov:Agent,
+        prov:SoftwareAgent ;
+    rdfs:label "qmof-audit-verifier/0.1" .
+
