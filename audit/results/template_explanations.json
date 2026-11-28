@@ -1,0 +1,30 @@
+{
+  "runs": 700,
+  "selections": 3500,
+  "claims": 9994,
+  "counts": {
+    "with_tracing": {
+      "Suitable electronic band gap": {
+        "supported": 3364
+      },
+      "Low density structure": {
+        "supported": 3130
+      },
+      "Void fraction unavailable; porosity is not used for numerical ranking": {
+        "supported": 3500
+      }
+    },
+    "without_tracing": {
+      "Suitable electronic band gap": {
+        "supported": 3364
+      },
+      "Low density structure": {
+        "supported": 3130
+      },
+      "Void fraction unavailable; porosity is not used for numerical ranking": {
+        "supported": 3500
+      }
+    }
+  },
+  "non_supported_examples": {}
+}
