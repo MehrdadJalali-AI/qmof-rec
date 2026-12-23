@@ -110,6 +110,7 @@ def main(argv=None) -> int:
     ap.add_argument("traces", type=Path)
     ap.add_argument("--provider", default="openai", choices=["openai", "gemini", "ollama", "fake"])
     ap.add_argument("--model")
+    ap.add_argument("--extractor-model", help="model that splits explanations into claims (default: the same model)")
     ap.add_argument("--method", default="LEA")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--top", type=int, default=3)
@@ -120,6 +121,8 @@ def main(argv=None) -> int:
     out = args.out or ROOT / "audit" / "results" / "llm" / f"{provider.name}_{provider.model}"
     llm = CachedLLM(provider, ROOT / "audit" / "results" / "llm" / f"cache_{provider.name}.jsonl"
                     if args.out is None else out / "cache.jsonl")
+    extractor = llm if args.extractor_model in (None, provider.model) else \
+        CachedLLM(make_provider(args.provider, args.extractor_model), llm.cache_path)
     queries = query_texts()
 
     records = [r for r in read_traces(args.traces) if r["method"] == args.method and int(r["seed"]) == args.seed
@@ -140,7 +143,7 @@ def main(argv=None) -> int:
                     text = revise(llm, c3_user, c3_text, c3_findings)
                 else:
                     text, user = explain(llm, cond, qid, formula, query, v, run, rank)
-                findings = verify_text(llm, v, text, run, qid)
+                findings = verify_text(extractor, v, text, run, qid)
                 if cond == "C3_provenance":
                     c3_text, c3_user, c3_findings = text, user, findings
                 rows.append({"run": run, "rank": rank, "qmof_id": qid, "condition": cond, "explanation": text,
@@ -148,9 +151,11 @@ def main(argv=None) -> int:
                                          "claim_type": f.claim_type, "verdict": r.verdict, "reason": r.reason,
                                          "rule": r.rule} for f, r in findings]})
 
-    summary = {"provider": provider.name, "model": provider.model, "explain_prompt": EXPLAIN_VERSION,
+    summary = {"provider": provider.name, "model": provider.model,
+               "extractor_model": extractor.provider.model, "explain_prompt": EXPLAIN_VERSION,
                "extract_prompt": PROMPT_VERSION, "method": args.method, "seed": args.seed, "top": args.top,
-               "api_calls": llm.calls, "cache_hits": llm.hits, "conditions": {}}
+               "api_calls": llm.calls + (extractor.calls if extractor is not llm else 0),
+               "cache_hits": llm.hits + (extractor.hits if extractor is not llm else 0), "conditions": {}}
     for cond in CONDITIONS:
         cr = [r for r in rows if r["condition"] == cond]
         claims = [c for r in cr for c in r["claims"]]
