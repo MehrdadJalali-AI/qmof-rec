@@ -78,3 +78,19 @@ def test_validate_rejects_bad_frames():
     ok = validate({"kind": "value", "materials": ["qmof-13a76dd"], "prop": "density",
                    "args": {"value": "0.98", "unit": "g/cm3"}}, "t", None, None)
     assert ok.kind == "value" and ok.args["value"] == 0.98
+    # models write null for arguments that do not apply
+    pair = {"kind": "compare", "materials": ["qmof-13a76dd", "qmof-ac6a77a"], "prop": "density"}
+    assert validate({**pair, "args": {"op": "gt", "delta": None}}, "t", None, None).args == {"op": "gt", "delta": 0.0}
+    assert validate({**pair, "args": {"op": None}}, "t", None, None).kind == "unparsed"
+    assert validate({"kind": "value", "materials": ["qmof-13a76dd"], "prop": "density",
+                     "args": {"value": None}}, "t", None, None).kind == "unparsed"
+
+
+def test_stated_scores_are_checked_against_scores():
+    qid, text = "qmof-13a76dd", "It has high scores for stability (1.0) and density (1.0). Its density is 0.98 g/cm3."
+    frame = {"kind": "value", "materials": [qid], "prop": "density", "args": {"value": 1.0}, "text": "and density (1.0)"}
+    assert validate(frame, text, None, None).kind == "score_value"
+    assert validate({**frame, "args": {"value": 1.0, "unit": "score"}}, text, None, None).kind == "score_value"
+    assert validate({**frame, "prop": "stability", "text": "stability (1.0)"}, text, None, None).kind == "score_value"
+    assert validate({**frame, "args": {"value": 0.98, "unit": "g/cm3"}, "text": "density is 0.98 g/cm3"},
+                    text, None, None).kind == "value"

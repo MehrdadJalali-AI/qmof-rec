@@ -7,6 +7,7 @@ run can be replayed exactly without calling the API again.
 Providers:
     openai  - pinned model via the OpenAI API (QMOF-Rec's own provider); needs OPENAI_API_KEY
     gemini  - via google-genai; needs GEMINI_API_KEY (optional)
+    ollama  - open model on a local Ollama server (OLLAMA_BASE_URL, default http://localhost:11434/v1); no key
     fake    - deterministic stand-in for tests and dry runs; makes no network calls
 """
 from __future__ import annotations
@@ -18,7 +19,8 @@ import re
 from pathlib import Path
 from typing import Protocol
 
-DEFAULT_MODELS = {"openai": "gpt-4o-mini-2024-07-18", "gemini": "gemini-2.0-flash-001", "fake": "fake-1"}
+DEFAULT_MODELS = {"openai": "gpt-4o-mini-2024-07-18", "gemini": "gemini-2.0-flash-001",
+                  "ollama": "llama3.1:8b-instruct-q4_K_M", "fake": "fake-1"}
 
 
 class Provider(Protocol):
@@ -44,6 +46,19 @@ class OpenAIProvider:
             kwargs["response_format"] = {"type": "json_object"}
         resp = self.client.chat.completions.create(**kwargs)
         return resp.choices[0].message.content or ""
+
+
+class OllamaProvider(OpenAIProvider):
+    """Local open model through Ollama's OpenAI-compatible endpoint."""
+
+    name = "ollama"
+
+    def __init__(self, model: str, temperature: float = 0.0, seed: int = 42):
+        from openai import OpenAI
+
+        self.client = OpenAI(base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1"), api_key="ollama",
+                             timeout=1800)
+        self.model, self.temperature, self.seed = model, temperature, seed
 
 
 class GeminiProvider:
@@ -144,6 +159,8 @@ def make_provider(name: str, model: str | None = None) -> Provider:
     model = model or DEFAULT_MODELS[name]
     if name == "openai":
         return OpenAIProvider(model)
+    if name == "ollama":
+        return OllamaProvider(model)
     if name == "gemini":
         return GeminiProvider(model)
     if name == "fake":

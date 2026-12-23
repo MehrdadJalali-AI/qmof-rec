@@ -15,8 +15,15 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "verifier"))
 from claims import ClaimFrame  # noqa: E402
+from verify import SCORE_ONLY  # noqa: E402
 
 PROMPT_VERSION = "extract_v1"
+# Arguments and number of materials a rule cannot do without; a frame lacking them is unparsed, never guessed.
+REQUIRED_ARGS = {"value": ("value",), "compare": ("op",), "extreme_in_run": ("extreme", "k"), "rank": ("rank",),
+                 "in_window": ("lo", "hi"), "below": ("threshold",), "evidence_type": ("type",),
+                 "prediction_exists": ("value",), "score_fallback": ("value",),
+                 "proxy_input_replaced": ("proxy", "value"), "functional_conflict": ("f1", "f2")}
+TWO_MATERIALS = {"compare", "record_conflict", "same_material"}
 PROPS = ["band_gap", "density", "void_fraction", "stability", "semantic_relevance", "proxy_s", "proxy_a"]
 KINDS = {
     "value": "a property has a stated value. args: value (number), unit ('eV','g/cm3','kg/m3'), approx (bool), "
@@ -77,6 +84,16 @@ def extract_llm(llm, text: str, context_run: str | None = None, default_material
     return frames
 
 
+def _states_score(text: str, span: str, prop: str | None, args: dict) -> bool:
+    """True if a "value" frame is about a ranking score (0-1, no unit), not about the material property itself."""
+    if prop in SCORE_ONLY:
+        return True
+    if str(args.get("unit", "")).lower() not in ("", "score", "none", "unitless", "dimensionless"):
+        return False
+    sentence = next((s for s in re.split(r"(?<=[.!?])\s+", text) if span.strip(" .") in s), span)
+    return re.search(r"score", sentence, re.I) is not None
+
+
 def validate(it: dict, text: str, run: str | None, default_material: str | None) -> ClaimFrame:
     span = str(it.get("text") or text)
     mats = [m for m in (it.get("materials") or []) if isinstance(m, str) and re.fullmatch(r"qmof-[0-9a-f]{7}", m)]
@@ -84,7 +101,8 @@ def validate(it: dict, text: str, run: str | None, default_material: str | None)
         mats = [default_material]
     kind = it.get("kind")
     prop = it.get("prop") if it.get("prop") in PROPS else None
-    args = it.get("args") if isinstance(it.get("args"), dict) else {}
+    # null means "not given", so it is the same as leaving the argument out
+    args = {k: v for k, v in it["args"].items() if v is not None} if isinstance(it.get("args"), dict) else {}
     ctype = it.get("claim_type") if it.get("claim_type") in ("property", "computation", "application") else "property"
     if kind not in KINDS or not mats:
         return ClaimFrame("unparsed", mats, text=span, run=run)
@@ -100,9 +118,16 @@ def validate(it: dict, text: str, run: str | None, default_material: str | None)
                 args[key] = int(args[key])
             except (TypeError, ValueError):
                 return ClaimFrame("unparsed", mats, text=span, run=run)
+    for key in ("unit", "aspect", "f1", "f2", "functional", "type"):
+        if key in args and not isinstance(args[key], (list, dict)):
+            args[key] = str(args[key])
+    if any(isinstance(v, (list, dict)) for v in args.values()) \
+            or any(key not in args for key in REQUIRED_ARGS.get(kind, ())) \
+            or (kind in TWO_MATERIALS and len(mats) < 2):
+        return ClaimFrame("unparsed", mats, text=span, run=run)
     if kind == "compare":
         args.setdefault("delta", 0.0)
-        if args.get("op") not in ("gt", "lt") or len(mats) < 2:
+        if args["op"] not in ("gt", "lt"):
             return ClaimFrame("unparsed", mats, text=span, run=run)
     if kind == "application":
         args.setdefault("aspect", "unspecified")
@@ -116,4 +141,7 @@ def validate(it: dict, text: str, run: str | None, default_material: str | None)
         return ClaimFrame("unparsed", mats, text=span, run=run)
     if kind == "proxy_input_replaced" and args.get("proxy") not in ("proxy_s", "proxy_a"):
         return ClaimFrame("unparsed", mats, text=span, run=run)
+    # the prompt has no kind for "its density score is 1.0", so the model reports it as a property value
+    if kind == "value" and _states_score(text, span, prop, args):
+        kind = "score_value"
     return ClaimFrame(kind, mats, prop, args, run=run, text=span, claim_type=ctype)

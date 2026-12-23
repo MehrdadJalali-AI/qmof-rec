@@ -108,7 +108,7 @@ def revise(llm, first_user: str, first: str, findings) -> str:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("traces", type=Path)
-    ap.add_argument("--provider", default="openai", choices=["openai", "gemini", "fake"])
+    ap.add_argument("--provider", default="openai", choices=["openai", "gemini", "ollama", "fake"])
     ap.add_argument("--model")
     ap.add_argument("--method", default="LEA")
     ap.add_argument("--seed", type=int, default=42)

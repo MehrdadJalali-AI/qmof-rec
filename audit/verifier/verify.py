@@ -304,6 +304,18 @@ class Verifier:
                       f"{f.args['value']} {f.args.get('unit') or ''} (= {claimed:.4g} {obs.unit}).", "value",
                       [obs.node])
 
+    def _v_score_value(self, f):
+        """A stated score is checked against the recorded score; scores are quoted rounded, e.g. 0.47 for 0.4713."""
+        qid, prop, claimed = f.materials[0], f.prop, f.args["value"]
+        scores = [s for s in self.scores(qid, prop, f.run) if s.value is not None]
+        if not scores:
+            return Result(INSUFFICIENT, f"No {prop} score for {qid}.", "score_value")
+        s = scores[0]
+        ok = abs(claimed - s.value) <= 0.005 + 1e-9
+        return Result(SUPPORTED if ok else CONTRADICTED,
+                      f"The {prop} score of {qid} is {s.value:.4g}; the claim states {claimed:.4g}.", "score_value",
+                      [n for n in (s.node, s.tx) if n])
+
     def _v_in_window(self, f):
         qid, prop = f.materials[0], f.prop
         obs = self.obs(qid, prop)
