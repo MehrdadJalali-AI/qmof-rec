@@ -1,0 +1,41 @@
+case_id,code,uncertain,what_changed
+HO-MISS-01,lost,,cause and fallback of the zero score
+HO-MISS-02,lost,,unparsed
+HO-MISS-03,minor,,"adds ""calculated"""
+HO-MISS-04,identical,,
+HO-MISS-05,identical,,
+HO-MISS-06,lost,,"use in ranking; adds ""measured"""
+HO-MISS-07,identical,,
+HO-MISS-08,lost,,proxy whose input was replaced
+HO-EVID-01,minor,,"different kind, evidence kept as a qualifier"
+HO-EVID-02,identical,,
+HO-EVID-03,identical,,
+HO-EVID-04,minor,,score or property left open
+HO-EVID-05,minor,yes,drops that density is the input
+HO-EVID-06,lost,,neural network becomes computed
+HO-EVID-07,lost,,learned embedding becomes computed
+HO-EVID-08,identical,,
+HO-NUME-01,identical,,
+HO-NUME-02,identical,,
+HO-NUME-03,identical,,
+HO-NUME-04,identical,,
+HO-NUME-05,minor,yes,"adds ""measured"""
+HO-NUME-06,identical,,
+HO-NUME-07,identical,,
+HO-NUME-08,identical,,
+HO-RECO-01,identical,,
+HO-RECO-02,identical,,
+HO-RECO-03,minor,,property field empty
+HO-RECO-04,identical,,
+HO-RECO-05,minor,,keeps the two values as extra fields
+HO-RECO-06,identical,,
+HO-RECO-07,identical,,
+HO-RECO-08,identical,,
+HO-UNSU-01,lost,,separation becomes adsorption
+HO-UNSU-02,minor,,synthesis kept as its own aspect
+HO-UNSU-03,identical,,
+HO-UNSU-04,identical,,
+HO-UNSU-05,identical,,
+HO-UNSU-06,lost,yes,thermal stability becomes stability
+HO-UNSU-07,lost,,unparsed
+HO-UNSU-08,lost,yes,scoring window missing from the first frame; the second frame has it

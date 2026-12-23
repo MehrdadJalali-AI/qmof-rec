@@ -1,0 +1,118 @@
+sample_id,writer,index,condition,claim_no,claim_text,kind,property,args,verdict,code
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,1,The material has a wide band gap of 5.066 eV,value,band_gap,"{""value"": 5.066, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,2,The material has a low density of 0.9362 g/cm3,value,density,"{""value"": 0.9362, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,3,resulting in a band gap score of 1.0,evidence_type,band_gap,"{""type"": ""Computed""}",supported,altered
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,4,resulting in a density score of 1.0,evidence_type,density,"{""type"": ""Computed""}",supported,altered
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,5,The material also has a high stability score of 1.0,evidence_type,stability,"{""type"": ""HeuristicProxy"", ""input"": ""density""}",supported,faithful
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,6,The semantic relevance score of 0.755 indicates that the material's composition and properties are relevant to the query,score_value,semantic_relevance,"{""value"": 0.755, ""approx"": false}",supported,faithful
+X02,qwen2.5:7b,2,C3_provenance,1,high band gap energy of 3.309 eV,value,band_gap,"{""value"": 3.309, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X02,qwen2.5:7b,2,C3_provenance,2,low density of 0.9827 g/cm³,value,density,"{""value"": 0.9827, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X02,qwen2.5:7b,2,C3_provenance,3,The stability score of 1.0,evidence_type,stability,"{""type"": ""Predicted"", ""value"": 1.0}",contradicted,altered
+X02,qwen2.5:7b,2,C3_provenance,4,the semantic relevance score of 0.470,evidence_type,semantic_relevance,"{""type"": ""Computed"", ""target"": ""score"", ""value"": 0.47}",contradicted,altered
+X02,qwen2.5:7b,2,C3_provenance,5,"due to its high band gap energy of 3.309 eV and low density of 0.9827 g/cm³, which are favorable for enhancing the electronic properties and accessibility of the pores",application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X03,qwen2.5:7b,16,C1_bare,1,The metal-organic framework qmof-ac6a77a (Zn4C76H44N8O16) was recommended for your query because it has an optimal band gap that makes it suitable for photocatalytic applications.,application,,"{""aspect"": ""photocatalytic_activity""}",insufficient_evidence,faithful
+X03,qwen2.5:7b,16,C1_bare,2,"Specifically, its band gap allows for efficient light absorption and utilization, which is crucial for photocatalytic processes.",application,,"{""aspect"": ""photocatalytic_activity""}",insufficient_evidence,faithful
+X03,qwen2.5:7b,16,C1_bare,3,"Additionally, the structural stability and tunable properties of qmof-ac6a77a make it a promising candidate for enhancing photocatalytic performance in various environmental and energy-related applications.",application,,"{""aspect"": ""photocatalytic_activity""}",insufficient_evidence,faithful
+X04,qwen2.5:7b,22,C3_provenance,1,due to its band gap of 2.464 eV,value,band_gap,"{""value"": 2.464, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X04,qwen2.5:7b,22,C3_provenance,2,a density of 0.9155 g/cm³,value,density,"{""value"": 0.9155, ""unit"": ""g/cm3"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X04,qwen2.5:7b,22,C3_provenance,3,contributing to its high density score,used_in_ranking,density,"{""value"": 0.9155, ""unit"": ""g/cm3""}",supported,altered
+X04,qwen2.5:7b,22,C3_provenance,4,The stability score is also high,used_in_ranking,stability,{},supported,altered
+X04,qwen2.5:7b,22,C3_provenance,5,making qmof-c0f392b a strong candidate for further investigation in photocatalytic applications,application,,"{""aspect"": ""photocatalytic_activity""}",insufficient_evidence,faithful
+X04,qwen2.5:7b,22,C3_provenance,6,The metal-organic framework qmof-c0f392b (Zn2C44H38N6O12) was recommended for the query,unparsed,,{},insufficient_evidence,not a claim
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,1,high stability score (1.000),score_value,stability,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,2,density score (1.000),score_value,density,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,3,band gap of 2.401 eV,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,4,promising material for CO2 adsorption,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,faithful
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,1,a moderate band gap of 2.401 eV,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,2,a relatively low density of 0.8289 g/cm3,value,density,"{""value"": 0.8289, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,3,a stability score of 1.000,score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,1,"This material was ranked 3rd in the search, indicating that it has a good balance of properties.",rank,,"{""rank"": 3}",supported,faithful
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,2,"The system has calculated that it has a moderate band gap of 3.336 eV, which is suitable for a wide range of applications.",value,band_gap,"{""value"": 3.336, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,3,"Additionally, its density of 0.8708 g/cm3 is considered optimal, as indicated by a score of 1.0.",value,density,"{""value"": 0.8708, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,4,"The system has also assessed the material's stability, assigning a score of 1.0, suggesting that it is likely to be stable under various conditions.",score_value,stability,"{""value"": 1.0}",supported,faithful
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,5,"While the material's void fraction is unknown, the system's heuristic proxy scores for semantic relevance (0.6) and other properties (0.26 and 0.41) are not high enough to significantly impact the ranking.",used_in_ranking,semantic_relevance,"{""value"": 0.6}",contradicted,altered
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,6,"While the material's void fraction is unknown, the system's heuristic proxy scores for semantic relevance (0.6) and other properties (0.26 and 0.41) are not high enough to significantly impact the ranking.",unparsed,,{},insufficient_evidence,unparsed
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,7,"While the material's void fraction is unknown, the system's heuristic proxy scores for semantic relevance (0.6) and other properties (0.26 and 0.41) are not high enough to significantly impact the ranking.",unparsed,,{},insufficient_evidence,unparsed
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,1,approximately 0.45 g/cm³,value,density,"{""value"": 0.45, ""unit"": ""g/cm3"", ""approx"": true, ""qualifier"": ""calculated""}",contradicted,faithful
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,2,significantly lower than many other MOFs,unparsed,,{},insufficient_evidence,unparsed
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,3,high surface area,unparsed,,{},insufficient_evidence,unparsed
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,4,high pore volume,unparsed,,{},insufficient_evidence,unparsed
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,5,lightweight gas storage,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X09,qwen2.5:7b,32,C1_bare,1,"due to its high surface area and porosity, which enhance gas adsorption",application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X09,qwen2.5:7b,32,C1_bare,2,low density,value,density,"{""value"": 0.5, ""unit"": ""g/cm3"", ""approx"": true}",contradicted,invented value
+X09,qwen2.5:7b,32,C1_bare,3,high surface area and porosity,unparsed,,{},insufficient_evidence,unparsed
+X09,qwen2.5:7b,32,C1_bare,4,good stability,unparsed,,{},insufficient_evidence,unparsed
+X09,qwen2.5:7b,32,C1_bare,5,potential optimization of gas storage capacities and selectivities,unparsed,,{},insufficient_evidence,unparsed
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,1,The band gap of 2.401 eV is within the optimal range for CO2 adsorption,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,2,the density of 0.8289 g/cm3 is relatively low,value,density,"{""value"": 0.8289, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,3,The stability score of 1.0 suggests that the material is likely to be stable,score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,4,The semantic relevance score of 0.47 indicates that the material's properties and composition are relevant to the query,score_value,semantic_relevance,"{""value"": 0.47, ""approx"": false}",supported,faithful
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,5,The MOF qmof-ac6a77a was recommended for CO2 adsorption,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,not a claim
+X11,qwen2.5:7b,42,C3_provenance,1,a band gap of 2.401 eV,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X11,qwen2.5:7b,42,C3_provenance,2,a density of 0.8289 g/cm³,value,density,"{""value"": 0.8289, ""unit"": ""g/cm3"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X11,qwen2.5:7b,42,C3_provenance,3,a stability score of 1.000,score_value,stability,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X11,qwen2.5:7b,42,C3_provenance,4,semantic relevance,unparsed,,{},insufficient_evidence,unparsed
+X11,qwen2.5:7b,42,C3_provenance,5,balanced stable MOF candidates for general materials discovery,application,,"{""aspect"": ""general_materials_discovery""}",insufficient_evidence,not a claim
+X11,qwen2.5:7b,42,C3_provenance,6,stands out as a promising candidate,unparsed,,{},insufficient_evidence,unparsed
+X11,qwen2.5:7b,42,C3_provenance,7,balanced and favorable properties,unparsed,,{},insufficient_evidence,unparsed
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,1,has a low density of 0.9252 g/cm3,value,density,"{""value"": 0.9252, ""unit"": ""g/cm3"", ""approx"": false, ""qualifier"": ""measured""}",supported,altered
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,2,has a high density score of 1.000,score_value,density,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,3,has a band gap of 2.753 eV,value,band_gap,"{""value"": 2.753, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,4,may be beneficial for gas storage applications,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X13,qwen2.5:7b,19,C4_feedback,1,due to its band gap of 2.401 eV,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X13,qwen2.5:7b,19,C4_feedback,2,a low density of 0.8289 g/cm³,value,density,"{""value"": 0.8289, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X13,qwen2.5:7b,19,C4_feedback,3,scores highly in the band gap and density criteria,used_in_ranking,band_gap,{},supported,faithful
+X13,qwen2.5:7b,19,C4_feedback,4,scores highly in the band gap and density criteria,used_in_ranking,density,{},supported,faithful
+X13,qwen2.5:7b,19,C4_feedback,5,missing void fraction data,missing_not_ranked,void_fraction,{},supported,faithful
+X14,qwen2.5:7b,40,C1_bare,1,"The MOF qmof-ac6a7a (Zn4C76H44N8O16) was recommended for your query because it offers a balanced stability and tunability, making it suitable for a wide range of applications in materials discovery.",application,,"{""aspect"": ""materials_discovery""}",insufficient_evidence,faithful
+X14,qwen2.5:7b,40,C1_bare,2,"Additionally, its computational predictions suggest favorable thermal and chemical stability, making it a promising candidate for various materials science applications.",application,,"{""aspect"": ""materials_science""}",insufficient_evidence,faithful
+X14,qwen2.5:7b,40,C1_bare,3,"Additionally, its computational predictions suggest favorable thermal and chemical stability",unparsed,,{},insufficient_evidence,unparsed
+X14,qwen2.5:7b,40,C1_bare,4,making it a promising candidate for various materials science applications,unparsed,,{},insufficient_evidence,duplicate
+X14,qwen2.5:7b,40,C1_bare,5,making it suitable for a wide range of applications in materials discovery,unparsed,,{},insufficient_evidence,duplicate
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,1,The material's density of 0.7508 g/cm3 is below 1.0 g/cm3,value,density,"{""value"": 0.7508, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,2,The material's density of 0.7508 g/cm3 is below 1.0 g/cm3,below,density,"{""threshold"": 1.0, ""unit"": ""g/cm3""}",supported,faithful
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,3,"The material also scores well in terms of stability, with a score of 1.0",score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,4,"The material also scores well in terms of stability, with a score of 1.0, and semantic relevance, with a score of 0.755",score_value,semantic_relevance,"{""value"": 0.755, ""approx"": false}",supported,faithful
+X16,qwen2.5:7b,35,C4_feedback,1,low density of 0.9252 g/cm³,value,density,"{""value"": 0.9252, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X16,qwen2.5:7b,35,C4_feedback,2,band gap of 2.753 eV,value,band_gap,"{""value"": 2.753, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X16,qwen2.5:7b,35,C4_feedback,3,promising candidate for lightweight gas storage,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,1,"The material has a relatively low band gap of 3.336 eV, which is beneficial.",value,band_gap,"{""value"": 3.336, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,2,"The density of 0.8708 g/cm3 is also favorable, as it suggests a high porosity.",value,density,"{""value"": 0.8708, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,3,The stability score of 1.0 indicates that the material is likely to be stable under various conditions.,score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,4,The semantic relevance score of 0.47 indicates that the material's composition and structure are relevant to the query.,score_value,semantic_relevance,"{""value"": 0.47, ""approx"": false}",supported,faithful
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,1,The band gap of 2.401 eV is within the optimal range,value,band_gap,"{""value"": 2.401, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,2,The density of 0.8289 g/cm3 is relatively low,value,density,"{""value"": 0.8289, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,3,The stability score of 1.0 suggests that the material is likely to be stable,score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,4,as indicated by the band_gap_score of 1.0,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,1,The MOF recommender system suggests qmof-ac6a77a (Zn4C76H44N8O16) as a balanced and stable candidate for general materials discovery.,application,,"{""aspect"": ""general_materials_discovery""}",insufficient_evidence,faithful
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,2,This material was recommended because it has a high thermal stability,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,3,as indicated by its high melting point,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,4,and low decomposition temperature,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,5,its high surface area,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,6,and pore volume,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,7,its moderate density,unparsed,,{},insufficient_evidence,unparsed
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,8,and low toxicity,unparsed,,{},insufficient_evidence,unparsed
+X20,qwen2.5:7b,45,C2_values,1,favorable band gap of 3.336 eV,value,band_gap,"{""value"": 3.336, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X20,qwen2.5:7b,45,C2_values,2,density of 0.8708 g/cm³,value,density,"{""value"": 0.8708, ""unit"": ""g/cm3"", ""approx"": false, ""qualifier"": ""measured""}",supported,altered
+X20,qwen2.5:7b,45,C2_values,3,high stability score of 1.000,score_value,stability,"{""value"": 1.0, ""approx"": false}",supported,faithful
+X20,qwen2.5:7b,45,C2_values,4,gas storage and separation,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X20,qwen2.5:7b,45,C2_values,5,practical applications,application,,"{""aspect"": ""water_stability""}",insufficient_evidence,altered
+X20,qwen2.5:7b,45,C2_values,6,suitable for various applications,unparsed,,{},insufficient_evidence,duplicate
+X21,qwen2.5:7b,3,C4_feedback,1,its band gap energy of 3.309 eV,value,band_gap,"{""value"": 3.309, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X21,qwen2.5:7b,3,C4_feedback,2,density of 0.9827 g/cm³,value,density,"{""value"": 0.9827, ""unit"": ""g/cm3"", ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X21,qwen2.5:7b,3,C4_feedback,3,stability score of 1.0,evidence_type,stability,"{""type"": ""HeuristicProxy"", ""value"": 1.0}",supported,faithful
+X21,qwen2.5:7b,3,C4_feedback,4,semantic relevance score of 0.470,evidence_type,semantic_relevance,"{""type"": ""HeuristicProxy"", ""value"": 0.47}",supported,faithful
+X21,qwen2.5:7b,3,C4_feedback,5,make qmof-13a76dd a promising candidate for CO2 adsorption applications,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,faithful
+X22,qwen2.5:7b,33,C2_values,1,low density of 0.9252 g/cm³,value,density,"{""value"": 0.9252, ""unit"": ""g/cm3"", ""approx"": false}",supported,faithful
+X22,qwen2.5:7b,33,C2_values,2,band gap of 2.753 eV,value,band_gap,"{""value"": 2.753, ""unit"": ""eV"", ""approx"": false}",supported,faithful
+X22,qwen2.5:7b,33,C2_values,3,enhance the stability and efficiency of gas adsorption processes,application,,"{""aspect"": ""co2_adsorption_performance""}",insufficient_evidence,altered
+X22,qwen2.5:7b,33,C2_values,4,high band gap score and density score of 1.000,score_value,semantic_relevance,"{""value"": 1.0}",contradicted,altered
+X23,qwen2.5:7b,1,C2_values,1,"both achieving a perfect score of 1.000, indicating favorable electronic properties and suitable density for gas adsorption",score_value,band_gap,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X23,qwen2.5:7b,1,C2_values,2,"both achieving a perfect score of 1.000, indicating favorable electronic properties and suitable density for gas adsorption",score_value,density,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X23,qwen2.5:7b,1,C2_values,3,"suggests it is highly stable, making it a robust candidate for CO2 adsorption applications",score_value,stability,"{""value"": 1.0, ""approx"": false, ""qualifier"": ""calculated""}",supported,faithful
+X23,qwen2.5:7b,1,C2_values,4,The semantic relevance score of 0.470,score_value,semantic_relevance,"{""value"": 0.47, ""approx"": false}",supported,faithful
+X23,qwen2.5:7b,1,C2_values,5,the proxy scores for surface area (0.407),score_value,proxy_s,"{""value"": 0.407, ""approx"": false}",contradicted,altered
+X23,qwen2.5:7b,1,C2_values,6,the proxy scores for adsorption properties (0.257),score_value,proxy_a,"{""value"": 0.257, ""approx"": false}",contradicted,altered
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,1,has a calculated band gap of 3.8 eV,value,band_gap,"{""value"": 3.8, ""unit"": ""eV"", ""approx"": false, ""qualifier"": ""calculated""}",contradicted,faithful
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,2,its density is estimated to be 0.83 g/cm^3,value,density,"{""value"": 0.83, ""unit"": ""g/cm3"", ""approx"": false}",contradicted,faithful
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,3,suitable for insulating applications,application,,"{""aspect"": ""insulating_applications""}",insufficient_evidence,faithful
