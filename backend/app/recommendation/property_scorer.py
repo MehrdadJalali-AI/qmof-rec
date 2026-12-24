@@ -3,7 +3,7 @@
 The original ``score_*`` methods are unchanged so ranking results stay
 identical. The ``*_with_status`` variants return the same score plus a
 provenance status, so a missing value scored as 0.0 is recorded as a fallback
-rather than looking like a real low score (QMOF-Audit, Phase A).
+rather than looking like a real low score (ProvAudit, Phase A).
 """
 
 OBSERVED = "observed"

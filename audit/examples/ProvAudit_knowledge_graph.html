@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QMOF-Audit provenance graph</title>
+<title>ProvAudit provenance graph</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: clinical, exact, a methods figure in a journal.
    IDEA: a scientific plate: the provenance graph as a labelled figure, one lane per material.
-   PICTURE: the full QMOF-Audit graph, PROV shapes (entity rounded, activity square, agent notched).
+   PICTURE: the full ProvAudit graph, PROV shapes (entity rounded, activity square, agent notched).
    COLOUR and TYPE: white plate, ink, prussian for evidence that holds, carmine for what breaks; Literata.
    LAYOUT: finding and counts, then the plate full width, detail panel beside it, schema and Turtle below. */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mute:light-dark(#5c6270,#9aa1b0);
@@ -51,7 +51,7 @@ pre{overflow:auto;max-height:420px;background:var(--panel);border:1px solid var(
 header code{overflow-wrap:anywhere}
 </style></head><body>
 <header class="band head">
-<div><h1>QMOF-Audit provenance graph: every value, score and verdict traced to its source</h1>
+<div><h1>ProvAudit provenance graph: every value, score and verdict traced to its source</h1>
 <p>Built from the real execution traces of one QMOF-Rec run (<code>q3_lightweight_storage|seed50|ParetoCrowding</code>, top 3 picks): QMOF snapshot, property observations, scoring transformations, the run and its selections, plus pilot-set claims about these materials and their verification results. The graph passes every rule in <code>shapes.ttl</code>.</p></div>
 <div><div class="kpis" id="kpis"></div>
 <p class="mute">Real data: QMOF IDs, formulas, values and fallbacks come from <code>traces.jsonl</code> (code abf9c1f2). Claims are pilot cases MISS-01, MISS-02, MISS-03, EVID-04, EVID-05; their verdicts are draft labels by labeller 1, not yet second-labelled, and no automated verifier exists yet. Snapshot hash of the run graph: <code>f42598f8b02335ed…</code>.</p></div>
@@ -63,7 +63,7 @@ header code{overflow-wrap:anywhere}
 <button id="reset">Clear selection</button>
 </div>
 <div class="plate">
-<div class="figwrap"><svg id="kg" role="img" aria-label="QMOF-Audit knowledge graph"></svg></div>
+<div class="figwrap"><svg id="kg" role="img" aria-label="ProvAudit knowledge graph"></svg></div>
 <aside class="panel" id="panel" aria-live="polite"></aside>
 </div>
 <div class="legend" id="legend"></div>

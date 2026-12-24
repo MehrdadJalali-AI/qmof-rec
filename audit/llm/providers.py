@@ -1,4 +1,4 @@
-"""LLM providers for the QMOF-Audit explanation experiment.
+"""LLM providers for the ProvAudit explanation experiment.
 
 All calls go through ``CachedLLM``: every request and response is stored in a
 JSONL cache keyed by a hash of (provider, model, messages, parameters), so a

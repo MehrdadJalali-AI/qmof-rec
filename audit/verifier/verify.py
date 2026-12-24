@@ -22,8 +22,8 @@ from rdflib.namespace import XSD
 from claims import ClaimFrame
 from evidence import PROV, QA, UNIT, material_iri, observation_iri
 
-VERIFIER_VERSION = "qmof-audit-verifier/0.1"
-VERIFIER_AGENT = QA["agent/qmof-audit-verifier"]
+VERIFIER_VERSION = "provaudit-verifier/0.1"
+VERIFIER_AGENT = QA["agent/provaudit-verifier"]
 SUPPORTED, CONTRADICTED, INSUFFICIENT = "supported", "contradicted", "insufficient_evidence"
 VERDICT_IRI = {SUPPORTED: QA.Supported, CONTRADICTED: QA.Contradicted, INSUFFICIENT: QA.InsufficientEvidence}
 CLAIM_TYPE_IRI = {"computation": QA.ComputationClaim, "property": QA.PropertyClaim,

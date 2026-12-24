@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Turn QMOF-Rec execution traces into a QMOF-Audit provenance graph.
+"""Turn QMOF-Rec execution traces into a ProvAudit provenance graph.
 
 Input: the JSONL file written by the protocol
 (``<output-dir>/execution_traces/traces.jsonl``, schema ``qmof-rec-trace/1``).
-Output: an RDF graph (Turtle) using PROV-O, QUDT and the QMOF-Audit vocabulary,
+Output: an RDF graph (Turtle) using PROV-O, QUDT and the ProvAudit vocabulary,
 validated against ``audit/schema/shapes.ttl``. A graph that fails validation
 is not written, because it cannot be trusted as evidence.
 
@@ -256,7 +256,7 @@ def build_graph(records: Iterable[dict[str, Any]]) -> Graph:
 
 
 def load_schema() -> tuple[Graph, Graph]:
-    ontology = Graph().parse(SCHEMA_DIR / "qmof_audit.ttl")
+    ontology = Graph().parse(SCHEMA_DIR / "provaudit.ttl")
     shapes = Graph().parse(SCHEMA_DIR / "shapes.ttl")
     return ontology, shapes
 

@@ -1,6 +1,6 @@
 """Evidence graphs for the verifier.
 
-``build_evidence_graph`` joins three sources into one QMOF-Audit graph:
+``build_evidence_graph`` joins three sources into one ProvAudit graph:
 
 1. execution traces of the named runs (via ``audit/graph/build_graph.py``);
 2. property observations from the QMOF metadata snapshot for materials that

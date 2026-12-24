@@ -977,7 +977,7 @@ def run_rag_evaluation(config: dict[str, Any], ranking_rows: list[dict[str, Any]
         "hallucination flags are constants assigned by the script; groundedness "
         "and limitation scores are keyword checks on that template. They cannot "
         "demonstrate factual accuracy or a zero hallucination rate. Independent "
-        "claim verification is the subject of QMOF-Audit.\n",
+        "claim verification is the subject of ProvAudit.\n",
         encoding="utf-8",
     )
 
@@ -1093,7 +1093,7 @@ INSULATING_BAND_GAP_RULE = "insulating_wide_gap_v1: bg>=3.5 -> 1.0, else 0.5 (sc
 
 
 def build_execution_traces(ranking_rows: list[dict[str, Any]], metadata: list[dict[str, Any]], config_path: Path) -> int:
-    """QMOF-Audit Phase A: record how every value behind every recommended
+    """ProvAudit Phase A: record how every value behind every recommended
     candidate was produced. Read-only: does not alter any ranking output."""
     by_id = {row["qmof_id"]: row for row in metadata}
     version = code_version(ROOT)

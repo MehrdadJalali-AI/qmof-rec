@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the QMOF-Audit 40-case pilot set from the frozen QMOF-Rec results.
+"""Build the ProvAudit 40-case pilot set from the frozen QMOF-Rec results.
 
 Eight cases in each of the five categories of the expose (Section 7), every
 claim grounded in a real QMOF record and real ranking output:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inter-annotator agreement for the QMOF-Audit pilot set.
+"""Inter-annotator agreement for the ProvAudit pilot set.
 
 Compares labeller 1's draft verdicts (pilot_cases.jsonl) with labeller 2's
 blind verdicts (a filled copy of pilot_blind.csv) and reports Cohen's kappa,

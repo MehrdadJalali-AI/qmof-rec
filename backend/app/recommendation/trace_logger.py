@@ -1,10 +1,10 @@
-"""Execution traces for QMOF-Audit (Phase A).
+"""Execution traces for ProvAudit (Phase A).
 
 For every recommended candidate this module records, per property, how the
 value used by QMOF-Rec was produced: the raw value, what kind of evidence it
 is, whether it was available, which transformation turned it into a score,
 which fallback rule (if any) was applied, and whether the result entered the
-ranking. QMOF-Audit turns these records into a PROV-O knowledge graph.
+ranking. ProvAudit turns these records into a PROV-O knowledge graph.
 
 The logger is read-only with respect to ranking: it never changes scores,
 ranks or candidate pools.

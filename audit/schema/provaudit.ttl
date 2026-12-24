@@ -9,7 +9,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 # ---------------------------------------------------------------------------
-# QMOF-Audit vocabulary, version 1.
+# ProvAudit vocabulary, version 1.
 #
 # Reuses PROV-O (entities, activities, agents) and QUDT (values and units).
 # Only what PROV-O and QUDT do not already provide is defined here:
@@ -19,7 +19,7 @@
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit>
     a owl:Ontology ;
-    dcterms:title "QMOF-Audit vocabulary" ;
+    dcterms:title "ProvAudit vocabulary" ;
     owl:versionInfo "1.0.0" ;
     owl:imports <http://www.w3.org/ns/prov-o#> ;
     rdfs:comment "Provenance-aware vocabulary for verifying claims in QMOF-Rec explanations." .

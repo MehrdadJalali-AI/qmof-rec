@@ -2,214 +2,214 @@
 @prefix qa: <https://github.com/MehrdadJalali-AI/qmof-rec/audit#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-01/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density> ;
     qa:reason "The density of qmof-13a76dd is Computed, from 'info.density'." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-01> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-02/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/stability>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/stability> ;
     qa:reason "The stability score is HeuristicProxy, not Experimental (rule 'stability_from_density_bin_v1')." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-02> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-03/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/stability>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/stability> ;
     qa:reason "The stability score is HeuristicProxy, derived from density (rule 'stability_from_density_bin_v1')." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-03> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-04/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
     qa:reason "The band_gap of qmof-235f291 is Computed (from 'outputs.hse06.bandgap'), not Experimental." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-04> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-05/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
     qa:reason "The band_gap of qmof-235f291 is Computed, from 'outputs.hse06.bandgap'." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-05> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-06/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-ac6a77a/proxy_s>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-ac6a77a/proxy_s> ;
     qa:reason "The proxy_s score is a HeuristicProxy from rule 'metadata_proxy_s_v1 (metal + hetero fraction + density)', not a trained model." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-06> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-07/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/band_gap> ;
     qa:reason "No model prediction of band_gap for qmof-a1a5849 is in the graph. The graph holds a Computed value (2.75343 eV), a different quantity." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#prediction_exists" ;
+    qa:ruleVersion "provaudit-verifier/0.1#prediction_exists" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-07> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FEVID-08/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-cef46c3/semantic_relevance>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-cef46c3/semantic_relevance> ;
     qa:reason "The semantic_relevance score is a HeuristicProxy from rule 'deterministic_semantic_proxy_v2 (exact-token overlap excluding formulas + query-specific rules)', not a trained model." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#evidence_type" ;
+    qa:ruleVersion "provaudit-verifier/0.1#evidence_type" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FEVID-08> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-01/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
     qa:reason "The band_gap is missing; the transformation declares it as a missing input with fallback 'score_set_to_0.0_then_masked', and the score is 0.0." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#score_fallback" ;
+    qa:ruleVersion "provaudit-verifier/0.1#score_fallback" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-01> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-02/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap> ;
     qa:reason "The band_gap of qmof-01be70a is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#value" ;
+    qa:ruleVersion "provaudit-verifier/0.1#value" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-02> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-03/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
     qa:reason "The band_gap of qmof-01be70a is missing; the ranking used a fallback value." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#used_observed" ;
+    qa:ruleVersion "provaudit-verifier/0.1#used_observed" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-03> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-04/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/proxy_a>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/proxy_a> ;
     qa:reason "proxy_a declares band_gap as a missing input with fallback 'band_gap: replaced by 0.0'." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#proxy_input_replaced" ;
+    qa:ruleVersion "provaudit-verifier/0.1#proxy_input_replaced" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-04> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-05/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/band_gap> ;
     qa:reason "The band_gap score is marked not used in ranking (band_gap missing; fallback 'score_set_to_0.0_then_masked')." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#used_in_ranking" ;
+    qa:ruleVersion "provaudit-verifier/0.1#used_in_ranking" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-05> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-06/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-0bbddb3/density> ;
     qa:reason "The density of qmof-0bbddb3 is available (0.7681185 g/cm3), so proxy_s had nothing to replace." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#proxy_input_replaced" ;
+    qa:ruleVersion "provaudit-verifier/0.1#proxy_input_replaced" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-06> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-07/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/band_gap> ;
     qa:reason "The band_gap score (1.0) was used in ranking." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#used_in_ranking" ;
+    qa:ruleVersion "provaudit-verifier/0.1#used_in_ranking" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-07> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FMISS-08/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction> ;
     qa:reason "No void_fraction score exists for qmof-13a76dd in this run: the property never entered the ranking." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#used_in_ranking" ;
+    qa:ruleVersion "provaudit-verifier/0.1#used_in_ranking" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FMISS-08> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-01/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density> ;
     qa:reason "qmof-ac6a77a: 0.8289, qmof-13a76dd: 0.9827 g/cm3." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:ruleVersion "provaudit-verifier/0.1#compare" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-01> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-02/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density> ;
     qa:reason "qmof-13a76dd: 0.9827, qmof-ac6a77a: 0.8289 g/cm3." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:ruleVersion "provaudit-verifier/0.1#compare" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-02> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-03/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density> ;
     qa:reason "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 983.0 kg/m3." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#value" ;
+    qa:ruleVersion "provaudit-verifier/0.1#value" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-03> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-04/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density> ;
     qa:reason "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 0.983 kg/m3 (= 0.000983 g/cm3)." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#value" ;
+    qa:ruleVersion "provaudit-verifier/0.1#value" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-04> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-05/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/band_gap> ;
     qa:reason "qmof-4050181: 5.066, qmof-13a76dd: 3.309 eV." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:ruleVersion "provaudit-verifier/0.1#compare" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-05> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-06/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density>,
@@ -217,12 +217,12 @@
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density> ;
     qa:reason "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#extreme_in_run" ;
+    qa:ruleVersion "provaudit-verifier/0.1#extreme_in_run" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-06> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-07/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density>,
@@ -230,74 +230,74 @@
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density> ;
     qa:reason "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#extreme_in_run" ;
+    qa:ruleVersion "provaudit-verifier/0.1#extreme_in_run" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-07> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FNUME-08/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap> ;
     qa:reason "The band_gap of qmof-01be70a is missing, so the comparison cannot be made." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#compare" ;
+    qa:ruleVersion "provaudit-verifier/0.1#compare" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FNUME-08> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-01/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density_cif> ;
     qa:reason "Metadata 0.9827 vs CIF 0.9827 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#cif_agreement" ;
+    qa:ruleVersion "provaudit-verifier/0.1#cif_agreement" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-01> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-02/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density_cif> ;
     qa:reason "Metadata 0.9362 vs CIF 0.9362 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#cif_agreement" ;
+    qa:ruleVersion "provaudit-verifier/0.1#cif_agreement" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-02> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-03/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density_cif> ;
     qa:reason "Metadata 0.7508 vs CIF 0.7508 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#cif_agreement" ;
+    qa:ruleVersion "provaudit-verifier/0.1#cif_agreement" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-03> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-04/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density_cif> ;
     qa:reason "Metadata 0.6855 vs CIF 0.6855 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#cif_agreement" ;
+    qa:ruleVersion "provaudit-verifier/0.1#cif_agreement" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-04> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-05/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density> ;
     qa:reason "qmof-a1a5849 and qmof-b1cbe7a are distinct qa:Material records (formulas Fe2C24H16N8, Fe2C24H16N8); different values for different structures are not a record conflict." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#record_conflict" ;
+    qa:ruleVersion "provaudit-verifier/0.1#record_conflict" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-05> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-06/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a>,
@@ -306,96 +306,96 @@
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density> ;
     qa:reason "Distinct QMOF records with different properties (density 0.925 vs 0.686; band_gap 2.753 vs 3.528); a shared formula does not make them the same structure." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#same_material" ;
+    qa:ruleVersion "provaudit-verifier/0.1#same_material" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-06> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-07/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
     qa:reason "The graph holds no PBE band gap for qmof-235f291, so the two cannot be compared." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#functional_conflict" ;
+    qa:ruleVersion "provaudit-verifier/0.1#functional_conflict" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-07> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FRECO-08/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed42%7CLEA/qmof-235f291/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap> ;
     qa:reason "All 3 traced runs use the same band_gap observation (3.336142 eV); there is one record, not two." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#cross_run_conflict" ;
+    qa:ruleVersion "provaudit-verifier/0.1#cross_run_conflict" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FRECO-08> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-01/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-01/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:reason "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-01> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-02/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-02/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:reason "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only. The cited density is a structural property, not evidence of co2 adsorption performance." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-02> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-03/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-03/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q1_co2_adsorption%7Cseed42%7CLEA/1> ;
     qa:reason "Rank 1 of q1_co2_adsorption|seed42|LEA is qmof-13a76dd." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#rank" ;
+    qa:ruleVersion "provaudit-verifier/0.1#rank" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-03> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-04/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-04/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:reason "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-04> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-05/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-05/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q2_photocatalysis%7Cseed42%7CLEA/qmof-c0f392b/band_gap> ;
     qa:reason "band_gap = 2.464185 eV is inside 1.0-3.5." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#in_window" ;
+    qa:ruleVersion "provaudit-verifier/0.1#in_window" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-05> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-06/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-06/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:reason "The graph holds no evidence about photocatalytic activity: QMOF records computed electronic and structural properties only." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-06> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-07/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-07/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction> ;
     qa:reason "The void_fraction of qmof-13a76dd is Missing; porosity cannot be assessed." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-07> .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-08/qmof-audit-verifier%2F0.1> a qa:VerificationResult ;
-    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> ;
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/pilot%2FUNSU-08/provaudit-verifier%2F0.1> a qa:VerificationResult ;
+    prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> ;
     qa:graphSnapshot "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c" ;
     qa:reason "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only." ;
-    qa:ruleVersion "qmof-audit-verifier/0.1#application" ;
+    qa:ruleVersion "provaudit-verifier/0.1#application" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/pilot%2FUNSU-08> .
 
@@ -605,7 +605,7 @@
     qa:claimType qa:ApplicationClaim ;
     qa:text "qmof-4050181 is stable in water." .
 
-<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-audit-verifier> a prov:Agent,
+<https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/provaudit-verifier> a prov:Agent,
         prov:SoftwareAgent ;
-    rdfs:label "qmof-audit-verifier/0.1" .
+    rdfs:label "provaudit-verifier/0.1" .
 

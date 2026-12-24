@@ -5,7 +5,7 @@
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 
-# SHACL shapes for QMOF-Audit graphs, version 1.
+# SHACL shapes for ProvAudit graphs, version 1.
 # Each shape encodes one rule the expose relies on. Violations mean the graph
 # cannot be trusted as evidence, so the graph builder refuses to write it.
 

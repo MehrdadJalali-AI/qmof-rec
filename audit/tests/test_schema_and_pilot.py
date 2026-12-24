@@ -1,4 +1,4 @@
-"""Tests for the QMOF-Audit schema, graph builder and pilot-set tools."""
+"""Tests for the ProvAudit schema, graph builder and pilot-set tools."""
 
 from __future__ import annotations
 

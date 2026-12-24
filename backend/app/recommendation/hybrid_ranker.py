@@ -153,7 +153,7 @@ class HybridRanker:
             "availability": availability,
             "void_fraction_available": void_fraction_available,
             "void_fraction_note": "unavailable; excluded from numerical ranking",
-            # Provenance fields (QMOF-Audit Phase A). They do not affect
+            # Provenance fields (ProvAudit Phase A). They do not affect
             # final_score; they record how each objective score was produced.
             "stability_source": stability_source,
             "provenance": {

@@ -1,4 +1,8 @@
-# QMOF-Audit
+# ProvAudit
+
+ProvAudit (Provenance-Aware Explanation Verification) was called QMOF-Audit before version 4 of the
+manuscript. The trace states, constraints and verdicts are not specific to one dataset. The claim
+kinds and rules are written for QMOF-Rec, the only case tested so far.
 
 Provenance-aware verification of claims in QMOF-Rec explanations. This folder
 only reads QMOF-Rec outputs; it never changes rankings.
@@ -12,7 +16,7 @@ conditions are not implemented yet.
 
 ```text
 audit/
-  schema/qmof_audit.ttl     vocabulary (PROV-O + QUDT + QMOF-Audit terms)
+  schema/provaudit.ttl     vocabulary (PROV-O + QUDT + ProvAudit terms)
   schema/shapes.ttl         SHACL validation rules
   graph/build_graph.py      traces.jsonl -> RDF graph, validated with SHACL
   graph/export_viewer.py    one run -> interactive HTML viewer + Turtle (with pilot claims)
@@ -77,14 +81,14 @@ qmof-235f291) plus pilot claims MISS-01..03 and EVID-04..05 with their
 VerificationResults (482 triples, SHACL-valid).
 
 - `graph_q3_seed50_ParetoCrowding_top3.ttl` is the Turtle. It loads in GraphDB, Protege, or Neo4j via neosemantics.
-- `QMOF_Audit_knowledge_graph.html` is a self-contained interactive viewer. Open it in a browser.
+- `ProvAudit_knowledge_graph.html` is a self-contained interactive viewer. Open it in a browser.
 
 The verdicts are labeller-1 draft labels from the pilot set, attributed to
 `qa:agent/labeller-1`; no automated verifier exists yet. Regenerate with:
 
 ```bash
 python3 audit/graph/export_viewer.py OUTPUT_DIR/benchmark/execution_traces/traces.jsonl \
-    audit/examples/QMOF_Audit_knowledge_graph.html \
+    audit/examples/ProvAudit_knowledge_graph.html \
     --ttl audit/examples/graph_q3_seed50_ParetoCrowding_top3.ttl \
     --run "q3_lightweight_storage|seed50|ParetoCrowding" --top 3 \
     --cases MISS-01,MISS-02,MISS-03,EVID-04,EVID-05

@@ -7,7 +7,7 @@ Guidance for AI coding assistants (and people) working in this repository.
 - **QMOF-Rec**: a multi-objective recommender for QMOF metal-organic frameworks (published in
   *Computational Materials Today*, DOI 10.1016/j.commt.2026.100068). Backend in `backend/`, protocol
   scripts in `scripts/`, frozen results in `artifacts/final_scenario_rules/`.
-- **QMOF-Audit** (`audit/`): provenance-aware verification of QMOF-Rec explanations. Execution traces,
+- **ProvAudit** (`audit/`): provenance-aware verification of QMOF-Rec explanations. Execution traces,
   an RDF provenance graph (PROV-O, QUDT, SKOS, SHACL), a rule-based verifier, evaluations and an LLM
   experiment. Start with `audit/README.md`.
 
@@ -38,7 +38,7 @@ python -m pip install -r requirements.txt -r backend/requirements.txt -r audit/r
 
 ```bash
 python -m pytest -q backend/tests      # QMOF-Rec, including provenance traces
-python -m pytest -q audit/tests        # QMOF-Audit (schema, pilot, verifier, held-out, LLM with fake provider)
+python -m pytest -q audit/tests        # ProvAudit (schema, pilot, verifier, held-out, LLM with fake provider)
 ```
 
 ## Common commands
@@ -66,7 +66,7 @@ python audit/llm/experiment.py TRACES.jsonl --provider openai
 
 | Folder | Contents |
 | --- | --- |
-| `schema/` | vocabulary (`qmof_audit.ttl`) and SHACL rules (`shapes.ttl`) |
+| `schema/` | vocabulary (`provaudit.ttl`) and SHACL rules (`shapes.ttl`) |
 | `graph/` | traces to graph (`build_graph.py`), interactive viewer (`export_viewer.py`) |
 | `examples/` | committed one-run graph instance and viewer |
 | `pilot/` | 40 labelled pilot cases, blind sheet, agreement (Cohen's kappa) |

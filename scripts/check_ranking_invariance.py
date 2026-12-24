@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 # Folders and columns that legitimately differ between runs or were added by
-# QMOF-Audit Phase A (labelling only, no effect on rankings).
+# ProvAudit Phase A (labelling only, no effect on rankings).
 IGNORED_DIRS = {"execution_traces", "figures"}
 ALLOWED_NEW_COLUMNS = {"scoring_note"}
 

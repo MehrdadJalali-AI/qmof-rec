@@ -1,4 +1,4 @@
-# QMOF-Audit Phase A: audit-prep changes to QMOF-Rec
+# ProvAudit Phase A: audit-prep changes to QMOF-Rec
 
 Goal: make QMOF-Rec record *how* every value behind a recommendation was
 produced, without changing any ranking result. Built against the current

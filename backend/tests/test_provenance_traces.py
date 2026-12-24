@@ -1,4 +1,4 @@
-"""QMOF-Audit Phase A: provenance fields and execution traces.
+"""ProvAudit Phase A: provenance fields and execution traces.
 
 These tests check that provenance is recorded correctly AND that recording it
 changes nothing about the scores used for ranking.
