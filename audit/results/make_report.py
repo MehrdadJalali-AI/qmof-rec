@@ -62,7 +62,7 @@ def main() -> int:
         md.append(f"| {r['set']} | {r['extractor']} | {'yes' if r['tracing'] else 'no'} | {r['accuracy']:.3f} | "
                   f"{r['macro_f1']:.3f} | {r['kappa']:.3f} | {r['false_supported']} | {r['unparsed']} | "
                   f"{r['reference']} |")
-    md += ["", "Notes: pilot reference labels are labeller-1 drafts until second labelling and adjudication; "
+    md += ["", "Notes: pilot reference labels are labeller 1's expert labels until second labelling and adjudication; "
            "held-out labels are constructed from the frozen data and need a human check. The extraction rules were "
            "developed on the pilot set and frozen before the held-out run.", ""]
     if tmpl:

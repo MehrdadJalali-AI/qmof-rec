@@ -5,7 +5,7 @@
     # later runs: reuse the committed evidence graph
     python3 audit/verifier/evaluate_pilot.py
 
-Reference labels are labeller 1's draft verdicts until labeller 2 has labelled
+Reference labels are labeller 1's expert verdicts until labeller 2 has labelled
 ``pilot_blind.csv`` and disagreements are adjudicated (``--reference`` then
 points at the adjudicated column). The extraction rules were written against
 this set, so the traced score is development-set agreement; the ablation

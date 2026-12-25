@@ -54,7 +54,7 @@ header code{overflow-wrap:anywhere}
 <div><h1>ProvAudit provenance graph: every value, score and verdict traced to its source</h1>
 <p>Built from the real execution traces of one QMOF-Rec run (<code>__RUN__</code>, top __K__ picks): QMOF snapshot, property observations, scoring transformations, the run and its selections, plus pilot-set claims about these materials and their verification results. The graph passes every rule in <code>shapes.ttl</code>.</p></div>
 <div><div class="kpis" id="kpis"></div>
-<p class="mute">Real data: QMOF IDs, formulas, values and fallbacks come from <code>traces.jsonl</code> (code __CODE__). Claims are pilot cases __CASES__; their verdicts are draft labels by labeller 1, not yet second-labelled, and no automated verifier exists yet. Snapshot hash of the run graph: <code>__SNAP__</code>.</p></div>
+<p class="mute">Real data: QMOF IDs, formulas, values and fallbacks come from <code>traces.jsonl</code> (code __CODE__). Claims are pilot cases __CASES__; their verdicts are expert labels by labeller 1, not yet second-labelled, and no automated verifier exists yet. Snapshot hash of the run graph: <code>__SNAP__</code>.</p></div>
 </header>
 <main class="band" style="padding-top:0">
 <div class="ctl">
@@ -74,7 +74,7 @@ header code{overflow-wrap:anywhere}
 <div><b>One lane per material.</b> Each <code>qa:Material</code> gets a lane. Its band gap, density and void fraction are <code>qa:PropertyObservation</code>s derived from the <code>qa:Source</code> snapshot (sha256 of <code>metadata.json</code>), attributed to the QMOF database agent.</div>
 <div><b>Missing is never zero.</b> qmof-01be70a and qmof-8fdee46 have no HSE06 band gap: the observation has availability <code>qa:Missing</code> and no value. The band-gap transformation declares <code>qa:missingInput</code> and fallback <code>score_set_to_0.0_then_masked</code> (dashed carmine link), and Proxy A records <code>band_gap: replaced by 0.0</code>.</div>
 <div><b>Proxy scores say what they stand in for.</b> Stability is <code>stability_from_density_bin_v1</code>: a <code>qa:HeuristicProxy</code> score that uses density and declares <code>qa:standsInFor "stability"</code>. No stability value exists in QMOF.</div>
-<div><b>Verdicts live apart from claims.</b> Each <code>qa:VerificationResult</code> carries verdict, reason, rule version and the snapshot hash, and cites what it <code>qa:inspected</code> (dotted link). Here they are attributed to labeller 1 (draft), not to software.</div>
+<div><b>Verdicts live apart from claims.</b> Each <code>qa:VerificationResult</code> carries verdict, reason, rule version and the snapshot hash, and cites what it <code>qa:inspected</code> (dotted link). Here they are attributed to labeller 1 (expert), not to software.</div>
 </div>
 </section>
 <section class="band" style="padding-top:0">

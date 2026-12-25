@@ -13,11 +13,11 @@ Inputs (all committed in the repository):
     backend/data/relaxed_structures/<qmof_id>.cif
 
 Outputs (in audit/pilot/):
-    pilot_cases.jsonl     full cases with evidence and labeller-1 draft verdicts
+    pilot_cases.jsonl     full cases with evidence and labeller-1 expert verdicts
     pilot_blind.csv       claim + evidence only, for the independent labeller 2
 
-Labelling protocol: labeller 1 (the builder of this set) drafts a verdict and
-rationale. Labeller 2 fills ``pilot_blind.csv`` without seeing them.
+Labelling protocol: labeller 1 (M. Jalali, domain expert and author of QMOF-Rec)
+gives each verdict; it is recorded with a rationale. Labeller 2 fills ``pilot_blind.csv`` without seeing them.
 ``agreement.py`` then reports Cohen's kappa, and disagreements are
 adjudicated into ``expected_verdict``. Until then ``expected_verdict`` is null.
 
@@ -47,7 +47,7 @@ CIF_DIR = ROOT / "backend" / "data" / "relaxed_structures"
 OUT_DIR = Path(__file__).resolve().parent
 
 PILOT_VERSION = "pilot_v1"
-LABELLER_1 = "S. S. Banerjee (draft)"
+LABELLER_1 = "M. Jalali (expert)"
 AVOGADRO = 6.02214076e23
 SUPPORTED, CONTRADICTED, INSUFFICIENT = "supported", "contradicted", "insufficient_evidence"
 

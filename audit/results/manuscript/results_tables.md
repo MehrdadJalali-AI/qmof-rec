@@ -11,7 +11,7 @@
 | Held-out set (40) | hand-written frames | yes | 1.000 | 1.000 | 1.000 | 0 | 0 | expected_verdict |
 | Held-out set (40) | hand-written frames | no | 0.725 | 0.729 | 0.598 | 1 | 0 | expected_verdict |
 
-Notes: pilot reference labels are labeller-1 drafts until second labelling and adjudication; held-out labels are constructed from the frozen data and need a human check. The extraction rules were developed on the pilot set and frozen before the held-out run.
+Notes: pilot reference labels are labeller 1's expert labels until second labelling and adjudication; held-out labels are constructed from the frozen data and need a human check. The extraction rules were developed on the pilot set and frozen before the held-out run.
 
 ## Table 2. QMOF-Rec template explanations
 

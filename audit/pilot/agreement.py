@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Inter-annotator agreement for the ProvAudit pilot set.
 
-Compares labeller 1's draft verdicts (pilot_cases.jsonl) with labeller 2's
+Compares labeller 1's expert verdicts (pilot_cases.jsonl) with labeller 2's
 blind verdicts (a filled copy of pilot_blind.csv) and reports Cohen's kappa,
 per-category agreement and every disagreement for adjudication.
 

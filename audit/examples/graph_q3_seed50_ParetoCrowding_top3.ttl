@@ -118,52 +118,52 @@
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/EVID-04> a qa:VerificationResult ;
     prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
-    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:graphSnapshot "1b19dbadc97c598a5d09b161c2f0ae5b152116b4dc01453a616d06b5438f2baf" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
     qa:reason "The value is an HSE06 calculation recorded as computed; the snapshot contains no experimental band gaps." ;
-    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:ruleVersion "pilot_v1 expert label (labeller 1)" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-04> .
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/EVID-05> a qa:VerificationResult ;
     prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
-    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:graphSnapshot "1b19dbadc97c598a5d09b161c2f0ae5b152116b4dc01453a616d06b5438f2baf" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap> ;
     qa:reason "The source field is outputs.hse06.bandgap." ;
-    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:ruleVersion "pilot_v1 expert label (labeller 1)" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/EVID-05> .
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-01> a qa:VerificationResult ;
     prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
-    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:graphSnapshot "1b19dbadc97c598a5d09b161c2f0ae5b152116b4dc01453a616d06b5438f2baf" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
     qa:reason "The trace records availability=missing, fallback score_set_to_0.0_then_masked, output 0.0." ;
-    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:ruleVersion "pilot_v1 expert label (labeller 1)" ;
     qa:verdict qa:Supported ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-01> .
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-02> a qa:VerificationResult ;
     prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
-    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:graphSnapshot "1b19dbadc97c598a5d09b161c2f0ae5b152116b4dc01453a616d06b5438f2baf" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
     qa:reason "No band-gap value exists in the snapshot; 0.0 is a fallback score, not a calculated property." ;
-    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:ruleVersion "pilot_v1 expert label (labeller 1)" ;
     qa:verdict qa:InsufficientEvidence ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-02> .
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#verification/MISS-03> a qa:VerificationResult ;
     prov:wasAttributedTo <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> ;
-    qa:graphSnapshot "f42598f8b02335edd34bca118c3e4c7805fd0341a7fbef8bee52f35a32dd10f4" ;
+    qa:graphSnapshot "1b19dbadc97c598a5d09b161c2f0ae5b152116b4dc01453a616d06b5438f2baf" ;
     qa:inspected <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap>,
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap> ;
     qa:reason "The execution record documents a missing band gap and a fallback, not an observation." ;
-    qa:ruleVersion "pilot_v1 manual draft (labeller 1)" ;
+    qa:ruleVersion "pilot_v1 expert label (labeller 1)" ;
     qa:verdict qa:Contradicted ;
     qa:verifies <https://github.com/MehrdadJalali-AI/qmof-rec/audit#claim/MISS-03> .
 
@@ -441,7 +441,7 @@
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/labeller-1> a prov:Agent,
         prov:Person ;
-    rdfs:label "S. S. Banerjee (labeller 1, draft)" .
+    rdfs:label "M. Jalali (labeller 1, expert)" .
 
 <https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/density> a qa:PropertyObservation ;
     prov:wasDerivedFrom <https://github.com/MehrdadJalali-AI/qmof-rec/audit#source/c406f8c5eb1612e26b1c165f084910e85c89b68ab342f9e6fde9b1a1a6574545> ;
@@ -543,7 +543,7 @@
         <https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-8fdee46/stability> ;
     prov:wasAssociatedWith <https://github.com/MehrdadJalali-AI/qmof-rec/audit#agent/qmof-rec> ;
     qa:activatedRule "lightweight_storage" ;
-    qa:codeVersion "abf9c1f263744cd237f5aa118b7e15d2fab03033" ;
+    qa:codeVersion "0754859efb99facb5f36db709c6a64b544972284" ;
     qa:configSha256 "1abd191bbbe0fd10746df047451f2e53a1a7e603a6ee11cbef4334023286ecc4" ;
     qa:method "ParetoCrowding" ;
     qa:queryId "q3_lightweight_storage" ;

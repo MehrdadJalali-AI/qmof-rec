@@ -21,7 +21,7 @@ Guidance for AI coding assistants (and people) working in this repository.
 - A missing value is never stored or reported as 0. Fallbacks are declared, not hidden.
 - `audit/heldout/heldout_cases.jsonl` is a frozen held-out set: do not edit it, and do not tune the
   extraction rules in `audit/verifier/claims.py` on it.
-- Pilot verdicts in `audit/pilot/pilot_cases.jsonl` are labeller-1 drafts; never fill in labeller-2
+- Pilot verdicts in `audit/pilot/pilot_cases.jsonl` are labeller 1's expert labels (M. Jalali); never fill in labeller-2
   labels.
 - Never commit API keys. The LLM experiment reads `OPENAI_API_KEY` (or `GEMINI_API_KEY`) from the
   environment; its response caches in `audit/results/llm/` are safe to commit.

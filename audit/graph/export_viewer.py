@@ -1,7 +1,7 @@
 """Export one QMOF-Rec run as an interactive provenance-graph page.
 
 Builds the RDF graph for the top-k selections of one run with build_graph.py,
-adds pilot-set claims about those materials with their (labeller-1 draft)
+adds pilot-set claims about those materials with their (labeller-1 expert)
 VerificationResults, validates everything with shapes.ttl, and writes a
 self-contained HTML viewer (SVG plate + Turtle).
 
@@ -60,10 +60,10 @@ def short(term) -> str:
 
 
 def add_claims(g, cases, run_id, k_ids, snapshot):
-    """Add Claim + VerificationResult nodes for pilot cases (labeller-1 drafts)."""
+    """Add Claim + VerificationResult nodes for pilot cases (labeller-1 expert labels)."""
     g.add((LABELLER, RDF.type, PROV.Agent))
     g.add((LABELLER, RDF.type, PROV.Person))
-    g.add((LABELLER, RDFS.label, Literal("S. S. Banerjee (labeller 1, draft)")))
+    g.add((LABELLER, RDFS.label, Literal("M. Jalali (labeller 1, expert)")))
     for c in cases:
         cid = c["case_id"]
         claim, vr = QA[f"claim/{cid}"], QA[f"verification/{cid}"]
@@ -82,7 +82,7 @@ def add_claims(g, cases, run_id, k_ids, snapshot):
         g.add((vr, QA.verifies, claim))
         g.add((vr, QA.verdict, VERDICTS[c["labeller_1_verdict"]]))
         g.add((vr, QA.reason, Literal(c["labeller_1_rationale"])))
-        g.add((vr, QA.ruleVersion, Literal(f"{c['pilot_version']} manual draft (labeller 1)")))
+        g.add((vr, QA.ruleVersion, Literal(f"{c['pilot_version']} expert label (labeller 1)")))
         g.add((vr, QA.graphSnapshot, Literal(snapshot)))
         g.add((vr, PROV.wasAttributedTo, LABELLER))
         for ev in c["evidence"]:
@@ -163,7 +163,7 @@ def to_viewer(g, run_id, picks):
             else:
                 t = {"Supported": "Supported", "Contradicted": "Contradicted",
                      "InsufficientEvidence": "Insufficient evidence"}[short(g.value(s, QA.verdict))[3:]]
-                sub = f"{cid} · draft"
+                sub = f"{cid} · expert label"
         elif cls == "Source":
             x, y, t, sub = 286, 50, "QMOF snapshot", "sha256 " + str(g.value(s, QA.sha256))[:10] + "…"
         elif cls == "RecommendationRun":
@@ -173,7 +173,7 @@ def to_viewer(g, run_id, picks):
             kind, y = "agent", 50
             label = str(g.value(s, RDFS.label))
             x, t = {QA["agent/qmof-database"]: (90, "QMOF database"), QA["agent/qmof-rec"]: (580, "QMOF-Rec"),
-                    LABELLER: (1266, "Labeller 1 (draft)")}[s]
+                    LABELLER: (1266, "Labeller 1 (expert)")}[s]
             sub = ""
         props = []
         for p, o in sorted(g.predicate_objects(s), key=lambda po: (short(po[0]), str(po[1]))):
