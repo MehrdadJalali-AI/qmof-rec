@@ -1,0 +1,859 @@
+{
+ "per_fault": {
+  "Wrong number": 3500,
+  "Wrong unit": 3500,
+  "Wrong rank": 3500,
+  "Reversed comparison": 3500,
+  "Proxy called a measurement": 3500,
+  "Rule called a trained model": 3500,
+  "Calculation called a measurement": 3370,
+  "Wrong functional": 3370,
+  "Missing value given as 0 eV": 130,
+  "Wrong fallback value": 130,
+  "Fallback called an observed input": 45,
+  "Masked score called used": 45
+ },
+ "runs": 488,
+ "counts": {
+  "Wrong number|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Calculation called a measurement|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong number|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no evidence types|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Calculation called a measurement|no evidence types|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong number|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Calculation called a measurement|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong number|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Calculation called a measurement|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong number|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Calculation called a measurement|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong number|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Calculation called a measurement|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong number|no tracing|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong number|no tracing|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Calculation called a measurement|no tracing|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Calculation called a measurement|no tracing|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong unit|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong unit|no tracing|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong unit|no tracing|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong rank|no tracing|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong rank|no tracing|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong functional|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|no evidence types|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong functional|no evidence types|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong functional|no source fields|true": {
+   "n": 100,
+   "as_designed": 0,
+   "contradicted": 100
+  },
+  "Wrong functional|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong functional|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong functional|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong functional|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Wrong functional|no tracing|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong functional|no tracing|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Reversed comparison|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Proxy called a measurement|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Reversed comparison|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no evidence types|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Proxy called a measurement|no evidence types|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Reversed comparison|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Proxy called a measurement|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Reversed comparison|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 0,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Reversed comparison|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Proxy called a measurement|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Reversed comparison|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Proxy called a measurement|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Reversed comparison|no tracing|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Reversed comparison|no tracing|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Proxy called a measurement|no tracing|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Proxy called a measurement|no tracing|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Rule called a trained model|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Rule called a trained model|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Rule called a trained model|no evidence types|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Rule called a trained model|no evidence types|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Rule called a trained model|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Rule called a trained model|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Rule called a trained model|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Rule called a trained model|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Rule called a trained model|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Rule called a trained model|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Rule called a trained model|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Rule called a trained model|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Rule called a trained model|no tracing|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Rule called a trained model|no tracing|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Missing value given as 0 eV|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|full|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong fallback value|full|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Missing value given as 0 eV|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no evidence types|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong fallback value|no evidence types|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Missing value given as 0 eV|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no source fields|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong fallback value|no source fields|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Missing value given as 0 eV|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no rules, inputs, fallbacks|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no rules, inputs, fallbacks|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Missing value given as 0 eV|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no ranking-use flags|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong fallback value|no ranking-use flags|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Missing value given as 0 eV|no availability|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Missing value given as 0 eV|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no availability|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Wrong fallback value|no availability|false": {
+   "n": 100,
+   "as_designed": 100,
+   "contradicted": 100
+  },
+  "Missing value given as 0 eV|no tracing|true": {
+   "n": 100,
+   "as_designed": 100,
+   "supported": 100
+  },
+  "Missing value given as 0 eV|no tracing|false": {
+   "n": 100,
+   "as_designed": 100,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no tracing|true": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Wrong fallback value|no tracing|false": {
+   "n": 100,
+   "as_designed": 0,
+   "insufficient_evidence": 100
+  },
+  "Fallback called an observed input|full|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|full|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|full|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|full|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Fallback called an observed input|no evidence types|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no evidence types|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no evidence types|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no evidence types|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Fallback called an observed input|no source fields|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no source fields|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no source fields|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no source fields|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Fallback called an observed input|no rules, inputs, fallbacks|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no rules, inputs, fallbacks|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no rules, inputs, fallbacks|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no rules, inputs, fallbacks|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Fallback called an observed input|no ranking-use flags|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no ranking-use flags|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no ranking-use flags|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no ranking-use flags|false": {
+   "n": 45,
+   "as_designed": 0,
+   "supported": 45
+  },
+  "Fallback called an observed input|no availability|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no availability|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no availability|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no availability|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Fallback called an observed input|no tracing|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Fallback called an observed input|no tracing|false": {
+   "n": 45,
+   "as_designed": 45,
+   "contradicted": 45
+  },
+  "Masked score called used|no tracing|true": {
+   "n": 45,
+   "as_designed": 45,
+   "supported": 45
+  },
+  "Masked score called used|no tracing|false": {
+   "n": 45,
+   "as_designed": 0,
+   "supported": 45
+  }
+ }
+}

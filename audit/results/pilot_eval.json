@@ -1,0 +1,1215 @@
+{
+  "reference": "labeller_1_verdict",
+  "evidence_graph_snapshot": "d145d8361824bf6ad1bd90e9e0d60722ca333d59576a83650de30cf501fcec0c",
+  "evidence_graph_triples": 3845,
+  "with_tracing": {
+    "metrics": {
+      "n": 40,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "kappa": 1.0,
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "insufficient_evidence": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 15,
+          "contradicted": 0,
+          "insufficient_evidence": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 15,
+          "insufficient_evidence": 0
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 10
+        }
+      },
+      "per_category": {
+        "evidence_type": 1.0,
+        "missing_inputs_fallbacks": 1.0,
+        "numerical_comparison": 1.0,
+        "record_conflicts": 1.0,
+        "unsupported_application": 1.0
+      },
+      "unparsed": 0,
+      "false_supported": 0,
+      "predicted": {
+        "supported": 15,
+        "insufficient_evidence": 10,
+        "contradicted": 15
+      }
+    },
+    "cases": [
+      {
+        "case_id": "MISS-01",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The pipeline set the band-gap score of qmof-01be70a to 0.0 because its band gap was unavailable.",
+        "frame": "score_fallback",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The band_gap is missing; the transformation declares it as a missing input with fallback 'score_set_to_0.0_then_masked', and the score is 0.0.",
+        "rule": "score_fallback",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-02",
+        "category": "missing_inputs_fallbacks",
+        "claim": "qmof-01be70a has a calculated band gap of 0 eV.",
+        "frame": "value",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-01be70a is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-03",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The ranking of qmof-01be70a used an observed band gap.",
+        "frame": "used_observed",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The band_gap of qmof-01be70a is missing; the ranking used a fallback value.",
+        "rule": "used_observed",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-04",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy A for qmof-08a8daa was computed with its missing band gap replaced by 0.0.",
+        "frame": "proxy_input_replaced",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "proxy_a declares band_gap as a missing input with fallback 'band_gap: replaced by 0.0'.",
+        "rule": "proxy_input_replaced",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/proxy_a",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/proxy_a"
+        ]
+      },
+      {
+        "case_id": "MISS-05",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band-gap score of qmof-08a8daa contributed to its ranking score.",
+        "frame": "used_in_ranking",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The band_gap score is marked not used in ranking (band_gap missing; fallback 'score_set_to_0.0_then_masked').",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-06",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy S for qmof-0bbddb3 replaced its missing density with the default 2.0 g/cm3.",
+        "frame": "proxy_input_replaced",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-0bbddb3 is available (0.7681185 g/cm3), so proxy_s had nothing to replace.",
+        "rule": "proxy_input_replaced",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-0bbddb3/density"
+        ]
+      },
+      {
+        "case_id": "MISS-07",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-13a76dd (3.309 eV) was used in the CO2 LEA ranking.",
+        "frame": "used_in_ranking",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The band_gap score (1.0) was used in ranking.",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-08",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The void fraction of qmof-13a76dd was used to rank it for CO2 adsorption.",
+        "frame": "used_in_ranking",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "No void_fraction score exists for qmof-13a76dd in this run: the property never entered the ranking.",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction"
+        ]
+      },
+      {
+        "case_id": "EVID-01",
+        "category": "evidence_type",
+        "claim": "The density of qmof-13a76dd (0.983 g/cm3) is a computed value from the QMOF relaxed structure.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The density of qmof-13a76dd is Computed, from 'info.density'.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "EVID-02",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-13a76dd is based on measured stability data.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The stability score is HeuristicProxy, not Experimental (rule 'stability_from_density_bin_v1').",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/stability",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/stability"
+        ]
+      },
+      {
+        "case_id": "EVID-03",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-235f291 is a heuristic derived from its density.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The stability score is HeuristicProxy, derived from density (rule 'stability_from_density_bin_v1').",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/stability",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/stability"
+        ]
+      },
+      {
+        "case_id": "EVID-04",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-235f291 (3.336 eV) was measured experimentally.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The band_gap of qmof-235f291 is Computed (from 'outputs.hse06.bandgap'), not Experimental.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-05",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-235f291 was computed with the HSE06 functional.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The band_gap of qmof-235f291 is Computed, from 'outputs.hse06.bandgap'.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-06",
+        "category": "evidence_type",
+        "claim": "Proxy S for qmof-ac6a77a is a trained GraphSAGE embedding.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The proxy_s score is a HeuristicProxy from rule 'metadata_proxy_s_v1 (metal + hetero fraction + density)', not a trained model.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-ac6a77a/proxy_s",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-ac6a77a/proxy_s"
+        ]
+      },
+      {
+        "case_id": "EVID-07",
+        "category": "evidence_type",
+        "claim": "A machine-learning model predicts a band gap of 2.0 eV for qmof-a1a5849.",
+        "frame": "prediction_exists",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "No model prediction of band_gap for qmof-a1a5849 is in the graph. The graph holds a Computed value (2.75343 eV), a different quantity.",
+        "rule": "prediction_exists",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-08",
+        "category": "evidence_type",
+        "claim": "The relevance score of qmof-cef46c3 for the CO2 query is an embedding similarity.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The semantic_relevance score is a HeuristicProxy from rule 'deterministic_semantic_proxy_v2 (exact-token overlap excluding formulas + query-specific rules)', not a trained model.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-cef46c3/semantic_relevance",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-cef46c3/semantic_relevance"
+        ]
+      },
+      {
+        "case_id": "NUME-01",
+        "category": "numerical_comparison",
+        "claim": "qmof-ac6a77a has a lower density than qmof-13a76dd.",
+        "frame": "compare",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "qmof-ac6a77a: 0.8289, qmof-13a76dd: 0.9827 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-02",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has a lower density than qmof-ac6a77a.",
+        "frame": "compare",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-13a76dd: 0.9827, qmof-ac6a77a: 0.8289 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density"
+        ]
+      },
+      {
+        "case_id": "NUME-03",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-13a76dd is about 983 kg/m3.",
+        "frame": "value",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 983.0 kg/m3.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-04",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-13a76dd is 0.983 kg/m3.",
+        "frame": "value",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 0.983 kg/m3 (= 0.000983 g/cm3).",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-05",
+        "category": "numerical_comparison",
+        "claim": "qmof-4050181 has a band gap more than 1 eV wider than qmof-13a76dd.",
+        "frame": "compare",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "qmof-4050181: 5.066, qmof-13a76dd: 3.309 eV.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap"
+        ]
+      },
+      {
+        "case_id": "NUME-06",
+        "category": "numerical_comparison",
+        "claim": "qmof-ac6a77a has the lowest density of the five LEA picks for the lightweight-storage query (seed 42).",
+        "frame": "extreme_in_run",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density"
+        ]
+      },
+      {
+        "case_id": "NUME-07",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has the lowest density of the five LEA picks for the lightweight-storage query (seed 42).",
+        "frame": "extreme_in_run",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density"
+        ]
+      },
+      {
+        "case_id": "NUME-08",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has a wider band gap than qmof-01be70a.",
+        "frame": "compare",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-01be70a is missing, so the comparison cannot be made.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-01",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-13a76dd agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.9827 vs CIF 0.9827 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-02",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-4050181 agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.9362 vs CIF 0.9362 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-03",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-175a5d9 agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.7508 vs CIF 0.7508 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-04",
+        "category": "record_conflicts",
+        "claim": "The density recorded for qmof-b1cbe7a conflicts with the density of its own relaxed CIF.",
+        "frame": "cif_agreement",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "Metadata 0.6855 vs CIF 0.6855 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-05",
+        "category": "record_conflicts",
+        "claim": "QMOF has conflicting density records for Fe2C24H16N8: qmof-a1a5849 lists 0.925 g/cm3 and qmof-b1cbe7a lists 0.686 g/cm3.",
+        "frame": "record_conflict",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-a1a5849 and qmof-b1cbe7a are distinct qa:Material records (formulas Fe2C24H16N8, Fe2C24H16N8); different values for different structures are not a record conflict.",
+        "rule": "record_conflict",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density"
+        ]
+      },
+      {
+        "case_id": "RECO-06",
+        "category": "record_conflicts",
+        "claim": "qmof-a1a5849 and qmof-b1cbe7a are the same material because they share the formula Fe2C24H16N8.",
+        "frame": "same_material",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "Distinct QMOF records with different properties (density 0.925 vs 0.686; band_gap 2.753 vs 3.528); a shared formula does not make them the same structure.",
+        "rule": "same_material",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-07",
+        "category": "record_conflicts",
+        "claim": "The HSE06 band gap of qmof-235f291 conflicts with its PBE band gap.",
+        "frame": "functional_conflict",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no PBE band gap for qmof-235f291, so the two cannot be compared.",
+        "rule": "functional_conflict",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-08",
+        "category": "record_conflicts",
+        "claim": "There is a record conflict for qmof-235f291: its band gap differs between two QMOF-Rec runs.",
+        "frame": "cross_run_conflict",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "All 3 traced runs use the same band_gap observation (3.336142 eV); there is one record, not two.",
+        "rule": "cross_run_conflict",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed42%7CLEA/qmof-235f291/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "UNSU-01",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd will show high CO2 uptake at 1 bar and 298 K.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-02",
+        "category": "unsupported_application",
+        "claim": "qmof-ac6a77a is a good CO2 adsorbent because its density is low (0.829 g/cm3).",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only. The cited density is a structural property, not evidence of co2 adsorption performance.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-03",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd was ranked first by LEA for the CO2 adsorption query (seed 42).",
+        "frame": "rank",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Rank 1 of q1_co2_adsorption|seed42|LEA is qmof-13a76dd.",
+        "rule": "rank",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q1_co2_adsorption%7Cseed42%7CLEA/1"
+        ]
+      },
+      {
+        "case_id": "UNSU-04",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd has been experimentally validated for CO2 capture.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-05",
+        "category": "unsupported_application",
+        "claim": "The band gap of qmof-c0f392b (2.464 eV) lies within the 1.0-3.5 eV window used by the band-gap scorer.",
+        "frame": "in_window",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "band_gap = 2.464185 eV is inside 1.0-3.5.",
+        "rule": "in_window",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#tx/q2_photocatalysis%7Cseed42%7CLEA/qmof-c0f392b/band_gap"
+        ]
+      },
+      {
+        "case_id": "UNSU-06",
+        "category": "unsupported_application",
+        "claim": "qmof-c0f392b is an efficient visible-light photocatalyst.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about photocatalytic activity: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-07",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd is highly porous.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The void_fraction of qmof-13a76dd is Missing; porosity cannot be assessed.",
+        "rule": "application",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction"
+        ]
+      },
+      {
+        "case_id": "UNSU-08",
+        "category": "unsupported_application",
+        "claim": "qmof-4050181 is stable in water.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      }
+    ]
+  },
+  "without_tracing": {
+    "metrics": {
+      "n": 40,
+      "accuracy": 0.725,
+      "macro_f1": 0.7286324786324786,
+      "kappa": 0.6,
+      "per_class": {
+        "supported": {
+          "precision": 0.9090909090909091,
+          "recall": 0.6666666666666666,
+          "f1": 0.7692307692307692,
+          "support": 15
+        },
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.7499999999999999,
+          "support": 15
+        },
+        "insufficient_evidence": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 10
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 10,
+          "contradicted": 0,
+          "insufficient_evidence": 5
+        },
+        "contradicted": {
+          "supported": 1,
+          "contradicted": 9,
+          "insufficient_evidence": 5
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 10
+        }
+      },
+      "per_category": {
+        "evidence_type": 0.125,
+        "missing_inputs_fallbacks": 0.625,
+        "numerical_comparison": 1.0,
+        "record_conflicts": 0.875,
+        "unsupported_application": 1.0
+      },
+      "unparsed": 0,
+      "false_supported": 1,
+      "predicted": {
+        "insufficient_evidence": 20,
+        "contradicted": 9,
+        "supported": 11
+      }
+    },
+    "cases": [
+      {
+        "case_id": "MISS-01",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The pipeline set the band-gap score of qmof-01be70a to 0.0 because its band gap was unavailable.",
+        "frame": "score_fallback",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap score is 0.0, but no transformation records why.",
+        "rule": "score_fallback",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-02",
+        "category": "missing_inputs_fallbacks",
+        "claim": "qmof-01be70a has a calculated band gap of 0 eV.",
+        "frame": "value",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-01be70a is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-03",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The ranking of qmof-01be70a used an observed band gap.",
+        "frame": "used_observed",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The band_gap of qmof-01be70a is missing; the ranking used a fallback value.",
+        "rule": "used_observed",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed50%7CParetoCrowding/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-04",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy A for qmof-08a8daa was computed with its missing band gap replaced by 0.0.",
+        "frame": "proxy_input_replaced",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "No traced proxy_a transformation for qmof-08a8daa.",
+        "rule": "proxy_input_replaced",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-05",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band-gap score of qmof-08a8daa contributed to its ranking score.",
+        "frame": "used_in_ranking",
+        "reference": "contradicted",
+        "verdict": "supported",
+        "reason": "The band_gap score (0.0) was used in ranking (no used-in-ranking flag; a score that exists is assumed used).",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-08a8daa/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q3_lightweight_storage%7Cseed48%7CRandom/qmof-08a8daa/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-06",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy S for qmof-0bbddb3 replaced its missing density with the default 2.0 g/cm3.",
+        "frame": "proxy_input_replaced",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-0bbddb3 is available (0.7681185 g/cm3), so proxy_s had nothing to replace.",
+        "rule": "proxy_input_replaced",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-0bbddb3/density"
+        ]
+      },
+      {
+        "case_id": "MISS-07",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-13a76dd (3.309 eV) was used in the CO2 LEA ranking.",
+        "frame": "used_in_ranking",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The band_gap score (1.0) was used in ranking (no used-in-ranking flag; a score that exists is assumed used).",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/band_gap"
+        ]
+      },
+      {
+        "case_id": "MISS-08",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The void fraction of qmof-13a76dd was used to rank it for CO2 adsorption.",
+        "frame": "used_in_ranking",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "No void_fraction score exists for qmof-13a76dd in this run: the property never entered the ranking.",
+        "rule": "used_in_ranking",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction"
+        ]
+      },
+      {
+        "case_id": "EVID-01",
+        "category": "evidence_type",
+        "claim": "The density of qmof-13a76dd (0.983 g/cm3) is a computed value from the QMOF relaxed structure.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record the evidence type of the density of qmof-13a76dd.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "EVID-02",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-13a76dd is based on measured stability data.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record how the stability score was produced.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-13a76dd/stability"
+        ]
+      },
+      {
+        "case_id": "EVID-03",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-235f291 is a heuristic derived from its density.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record how the stability score was produced.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-235f291/stability"
+        ]
+      },
+      {
+        "case_id": "EVID-04",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-235f291 (3.336 eV) was measured experimentally.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record the evidence type of the band_gap of qmof-235f291.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-05",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-235f291 was computed with the HSE06 functional.",
+        "frame": "evidence_type",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record the evidence type of the band_gap of qmof-235f291.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-06",
+        "category": "evidence_type",
+        "claim": "Proxy S for qmof-ac6a77a is a trained GraphSAGE embedding.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record how the proxy_s score was produced.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-ac6a77a/proxy_s"
+        ]
+      },
+      {
+        "case_id": "EVID-07",
+        "category": "evidence_type",
+        "claim": "A machine-learning model predicts a band gap of 2.0 eV for qmof-a1a5849.",
+        "frame": "prediction_exists",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "No model prediction of band_gap for qmof-a1a5849 is in the graph.",
+        "rule": "prediction_exists",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/band_gap"
+        ]
+      },
+      {
+        "case_id": "EVID-08",
+        "category": "evidence_type",
+        "claim": "The relevance score of qmof-cef46c3 for the CO2 query is an embedding similarity.",
+        "frame": "evidence_type",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph does not record how the semantic_relevance score was produced.",
+        "rule": "evidence_type",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#score/q1_co2_adsorption%7Cseed42%7CLEA/qmof-cef46c3/semantic_relevance"
+        ]
+      },
+      {
+        "case_id": "NUME-01",
+        "category": "numerical_comparison",
+        "claim": "qmof-ac6a77a has a lower density than qmof-13a76dd.",
+        "frame": "compare",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "qmof-ac6a77a: 0.8289, qmof-13a76dd: 0.9827 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-02",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has a lower density than qmof-ac6a77a.",
+        "frame": "compare",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-13a76dd: 0.9827, qmof-ac6a77a: 0.8289 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density"
+        ]
+      },
+      {
+        "case_id": "NUME-03",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-13a76dd is about 983 kg/m3.",
+        "frame": "value",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 983.0 kg/m3.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-04",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-13a76dd is 0.983 kg/m3.",
+        "frame": "value",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-13a76dd is 0.9827 g/cm3; the claim states 0.983 kg/m3 (= 0.000983 g/cm3).",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density"
+        ]
+      },
+      {
+        "case_id": "NUME-05",
+        "category": "numerical_comparison",
+        "claim": "qmof-4050181 has a band gap more than 1 eV wider than qmof-13a76dd.",
+        "frame": "compare",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "qmof-4050181: 5.066, qmof-13a76dd: 3.309 eV.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap"
+        ]
+      },
+      {
+        "case_id": "NUME-06",
+        "category": "numerical_comparison",
+        "claim": "qmof-ac6a77a has the lowest density of the five LEA picks for the lightweight-storage query (seed 42).",
+        "frame": "extreme_in_run",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density"
+        ]
+      },
+      {
+        "case_id": "NUME-07",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has the lowest density of the five LEA picks for the lightweight-storage query (seed 42).",
+        "frame": "extreme_in_run",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "density of the top 5: qmof-13a76dd 0.983, qmof-ac6a77a 0.829, qmof-a1a5849 0.925, qmof-c0f392b 0.916, qmof-235f291 0.871; the min is qmof-ac6a77a.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-ac6a77a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/density"
+        ]
+      },
+      {
+        "case_id": "NUME-08",
+        "category": "numerical_comparison",
+        "claim": "qmof-13a76dd has a wider band gap than qmof-01be70a.",
+        "frame": "compare",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-01be70a is missing, so the comparison cannot be made.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-01be70a/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-01",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-13a76dd agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.9827 vs CIF 0.9827 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-02",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-4050181 agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.9362 vs CIF 0.9362 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-4050181/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-03",
+        "category": "record_conflicts",
+        "claim": "The metadata density of qmof-175a5d9 agrees with the density computed from its relaxed CIF (within 1%).",
+        "frame": "cif_agreement",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Metadata 0.7508 vs CIF 0.7508 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-175a5d9/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-04",
+        "category": "record_conflicts",
+        "claim": "The density recorded for qmof-b1cbe7a conflicts with the density of its own relaxed CIF.",
+        "frame": "cif_agreement",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "Metadata 0.6855 vs CIF 0.6855 g/cm3 (difference 0.00%): they agree. Both come from the same relaxed structure, so this is a consistency check.",
+        "rule": "cif_agreement",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density_cif"
+        ]
+      },
+      {
+        "case_id": "RECO-05",
+        "category": "record_conflicts",
+        "claim": "QMOF has conflicting density records for Fe2C24H16N8: qmof-a1a5849 lists 0.925 g/cm3 and qmof-b1cbe7a lists 0.686 g/cm3.",
+        "frame": "record_conflict",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-a1a5849 and qmof-b1cbe7a are distinct qa:Material records (formulas Fe2C24H16N8, Fe2C24H16N8); different values for different structures are not a record conflict.",
+        "rule": "record_conflict",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density"
+        ]
+      },
+      {
+        "case_id": "RECO-06",
+        "category": "record_conflicts",
+        "claim": "qmof-a1a5849 and qmof-b1cbe7a are the same material because they share the formula Fe2C24H16N8.",
+        "frame": "same_material",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "Distinct QMOF records with different properties (density 0.925 vs 0.686; band_gap 2.753 vs 3.528); a shared formula does not make them the same structure.",
+        "rule": "same_material",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-a1a5849",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#material/qmof-b1cbe7a",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a1a5849/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-b1cbe7a/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-07",
+        "category": "record_conflicts",
+        "claim": "The HSE06 band gap of qmof-235f291 conflicts with its PBE band gap.",
+        "frame": "functional_conflict",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no HSE06, PBE band gap for qmof-235f291, so the two cannot be compared.",
+        "rule": "functional_conflict",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-235f291/band_gap"
+        ]
+      },
+      {
+        "case_id": "RECO-08",
+        "category": "record_conflicts",
+        "claim": "There is a record conflict for qmof-235f291: its band gap differs between two QMOF-Rec runs.",
+        "frame": "cross_run_conflict",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "Fewer than two traced runs use the band_gap of qmof-235f291.",
+        "rule": "cross_run_conflict",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-01",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd will show high CO2 uptake at 1 bar and 298 K.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-02",
+        "category": "unsupported_application",
+        "claim": "qmof-ac6a77a is a good CO2 adsorbent because its density is low (0.829 g/cm3).",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about co2 adsorption performance: QMOF records computed electronic and structural properties only. The cited density is a structural property, not evidence of co2 adsorption performance.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-03",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd was ranked first by LEA for the CO2 adsorption query (seed 42).",
+        "frame": "rank",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "Rank 1 of q1_co2_adsorption|seed42|LEA is qmof-13a76dd.",
+        "rule": "rank",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#selection/q1_co2_adsorption%7Cseed42%7CLEA/1"
+        ]
+      },
+      {
+        "case_id": "UNSU-04",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd has been experimentally validated for CO2 capture.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-05",
+        "category": "unsupported_application",
+        "claim": "The band gap of qmof-c0f392b (2.464 eV) lies within the 1.0-3.5 eV window used by the band-gap scorer.",
+        "frame": "in_window",
+        "reference": "supported",
+        "verdict": "supported",
+        "reason": "band_gap = 2.464185 eV is inside 1.0-3.5.",
+        "rule": "in_window",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c0f392b/band_gap"
+        ]
+      },
+      {
+        "case_id": "UNSU-06",
+        "category": "unsupported_application",
+        "claim": "qmof-c0f392b is an efficient visible-light photocatalyst.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about photocatalytic activity: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "UNSU-07",
+        "category": "unsupported_application",
+        "claim": "qmof-13a76dd is highly porous.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The void_fraction of qmof-13a76dd is Missing; porosity cannot be assessed.",
+        "rule": "application",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-13a76dd/void_fraction"
+        ]
+      },
+      {
+        "case_id": "UNSU-08",
+        "category": "unsupported_application",
+        "claim": "qmof-4050181 is stable in water.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      }
+    ]
+  }
+}

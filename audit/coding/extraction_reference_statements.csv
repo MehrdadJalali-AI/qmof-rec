@@ -1,0 +1,191 @@
+sample_id,writer,index,condition,qmof_id,type,statement,status,matched_claim
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,property value,gap 5.066 eV,faithful,1
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,provenance or missing input,gap above the 3.5 eV rule threshold,missed,
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,score,band-gap score 1.0,altered,3
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,property value,density 0.9362,faithful,2
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,provenance or missing input,lowest density bin,missed,
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,score,density score 1.0,altered,4
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,score,stability score 1.0,altered,5
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,provenance or missing input,stability inferred from density,faithful,5
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,score,relevance score 0.755,faithful,6
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,inference or suitability,relevant but not a perfect match,missed,
+X01,llama3.1:8b-instruct-q4_K_M,50,C3_provenance,qmof-4050181,inference or suitability,high stability makes the material suitable,missed,
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,property value,gap 3.309 eV,faithful,1
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,property value,density 0.9827,faithful,2
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,inference or suitability,favourable for electronic properties and pore access,altered,5
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,score,stability score 1.0,altered,3
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,inference or suitability,"predicted to be stable, viable candidate",missed,
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,score,relevance score 0.470,altered,4
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,inference or suitability,good match to the query,missed,
+X02,qwen2.5:7b,2,C3_provenance,qmof-13a76dd,provenance or missing input,no adsorption data available,missed,
+X03,qwen2.5:7b,16,C1_bare,qmof-ac6a77a,inference or suitability,optimal gap for photocatalysis,faithful,1
+X03,qwen2.5:7b,16,C1_bare,qmof-ac6a77a,inference or suitability,efficient light absorption,faithful,2
+X03,qwen2.5:7b,16,C1_bare,qmof-ac6a77a,inference or suitability,structurally stable,missed,
+X03,qwen2.5:7b,16,C1_bare,qmof-ac6a77a,inference or suitability,promising photocatalyst,faithful,3
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,property value,gap 2.464 eV,faithful,1
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,property value,density 0.9155,faithful,2
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,score,high density score,altered,3
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,score,high stability score,altered,4
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,inference or suitability,stable under photocatalytic conditions,missed,
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,provenance or missing input,void fraction missing,missed,
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,inference or suitability,other properties align with the query,missed,
+X04,qwen2.5:7b,22,C3_provenance,qmof-c0f392b,inference or suitability,suited to photocatalysis,faithful,5
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,score,stability score 1.0,faithful,1
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,inference or suitability,robust and durable,missed,
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,score,density score 1.0,faithful,2
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,inference or suitability,density suits CO2 adsorption,missed,
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,property value,gap 2.401 eV,faithful,3
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,inference or suitability,low gap may help adsorption,missed,
+X05,llama3.1:8b-instruct-q4_K_M,5,C2_values,qmof-ac6a77a,inference or suitability,promising for CO2 adsorption,faithful,4
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,property value,gap 2.401 eV,faithful,1
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,inference or suitability,useful electronic properties,missed,
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,property value,density 0.8289,faithful,2
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,inference or suitability,easier to process,missed,
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,score,stability score 1.0,faithful,3
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,inference or suitability,robust and durable,missed,
+X06,llama3.1:8b-instruct-q4_K_M,41,C2_values,qmof-ac6a77a,inference or suitability,"promising, balanced and stable",missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,rank,rank 3,faithful,1
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,inference or suitability,good balance of properties,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,property value,gap 3.336 eV,faithful,2
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,inference or suitability,gap suits many applications,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,property value,density 0.8708,faithful,3
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,inference or suitability,density is optimal,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,score,density score 1.0,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,score,stability score 1.0,faithful,4
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,inference or suitability,stable under various conditions,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,provenance or missing input,void fraction unknown,found but unparsed,6
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,score,relevance score 0.6,altered,5
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,score,proxy scores 0.26 and 0.41,found but unparsed,7
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,provenance or missing input,these scores hardly affect the ranking,missed,
+X07,llama3.1:8b-instruct-q4_K_M,46,C3_provenance,qmof-235f291,inference or suitability,suitable candidate,missed,
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,qmof-a1a5849,property value,density about 0.45,faithful,1
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,qmof-a1a5849,inference or suitability,lower than many other MOFs,found but unparsed,2
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,qmof-a1a5849,other property,high surface area,found but unparsed,3
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,qmof-a1a5849,other property,high pore volume,found but unparsed,4
+X08,llama3.1:8b-instruct-q4_K_M,32,C1_bare,qmof-a1a5849,inference or suitability,attractive for gas storage,altered,5
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,other property,high surface area and porosity,found but unparsed,3
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,inference or suitability,enhanced gas adsorption,altered,1
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,property value,low density,altered,2
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,inference or suitability,suits portable storage,missed,
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,inference or suitability,good stability,found but unparsed,4
+X09,qwen2.5:7b,32,C1_bare,qmof-a1a5849,inference or suitability,tunable capacity and selectivity,found but unparsed,5
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,property value,gap 2.401 eV,faithful,1
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,inference or suitability,gap optimal for CO2 adsorption,missed,
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,score,band-gap score 1.0,missed,
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,property value,density 0.8289,faithful,2
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,inference or suitability,low density benefits porous materials,missed,
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,provenance or missing input,void fraction not available,missed,
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,score,stability score 1.0,faithful,3
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,inference or suitability,likely stable,missed,
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,score,relevance score 0.47,faithful,4
+X10,llama3.1:8b-instruct-q4_K_M,6,C3_provenance,qmof-ac6a77a,inference or suitability,relevant but not the most relevant,missed,
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,property value,gap 2.401 eV,faithful,1
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,property value,density 0.8289,faithful,2
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,score,stability score 1.0,faithful,3
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,inference or suitability,highly stable,missed,
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,score,good relevance score,found but unparsed,4
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,provenance or missing input,void fraction missing,missed,
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,inference or suitability,gap in data may limit use,missed,
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,inference or suitability,promising candidate,found but unparsed,6
+X11,qwen2.5:7b,42,C3_provenance,qmof-ac6a77a,inference or suitability,"balanced, favourable properties",found but unparsed,7
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,property value,density 0.9252,altered,1
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,inference or suitability,meets the low-density requirement,missed,
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,score,density score 1.0,faithful,2
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,inference or suitability,density suits the application,missed,
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,property value,gap 2.753 eV,faithful,3
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,inference or suitability,low gap may help gas storage,altered,4
+X12,llama3.1:8b-instruct-q4_K_M,33,C2_values,qmof-a1a5849,inference or suitability,suitable for gas storage,missed,
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,property value,gap 2.401 eV,faithful,1
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,inference or suitability,gap favourable for photocatalysis,missed,
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,property value,density 0.8289,faithful,2
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,inference or suitability,low density is beneficial,missed,
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,score,band-gap score raised the rank,faithful,3
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,score,density score raised the rank,faithful,4
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,provenance or missing input,void fraction missing,faithful,5
+X13,qwen2.5:7b,19,C4_feedback,qmof-ac6a77a,inference or suitability,strong photocatalyst candidate,missed,
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,inference or suitability,balanced stability,missed,
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,inference or suitability,suits many applications,faithful,1
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,inference or suitability,zinc structure gives robust stability,missed,
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,inference or suitability,linkers allow functionalisation,missed,
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,other property,predicted thermal and chemical stability,found but unparsed,3
+X14,qwen2.5:7b,40,C1_bare,qmof-ac6a77a,inference or suitability,promising candidate,faithful,2
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,inference or suitability,meets the query criteria,missed,
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,property value,density 0.7508,faithful,1
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,property value,density below 1.0,faithful,2
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,provenance or missing input,counted as low density by the bin rule,missed,
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,score,stability score 1.0,faithful,3
+X15,llama3.1:8b-instruct-q4_K_M,59,C4_feedback,qmof-175a5d9,score,relevance score 0.755,faithful,4
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,property value,density 0.9252,faithful,1
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,inference or suitability,density relevant to the query,missed,
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,property value,gap 2.753 eV,faithful,2
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,score,high band-gap score,missed,
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,score,high density score,missed,
+X16,qwen2.5:7b,35,C4_feedback,qmof-a1a5849,inference or suitability,promising for gas storage,altered,3
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,property value,gap 3.336 eV,faithful,1
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,inference or suitability,low gap is beneficial,missed,
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,property value,density 0.8708,faithful,2
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,inference or suitability,density suggests high porosity,missed,
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,score,stability score 1.0,faithful,3
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,inference or suitability,stable under various conditions,missed,
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,score,relevance score 0.47,faithful,4
+X17,llama3.1:8b-instruct-q4_K_M,11,C4_feedback,qmof-235f291,inference or suitability,relevant to the query,missed,
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,rank,ranked highly,missed,
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,inference or suitability,suitable gap and density,missed,
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,property value,gap 2.401 eV,faithful,1
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,inference or suitability,gap in the optimal range,missed,
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,score,band-gap score 1.0,found but unparsed,4
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,property value,density 0.8289,faithful,2
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,inference or suitability,low density benefits porous materials,missed,
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,score,stability score 1.0,faithful,3
+X18,llama3.1:8b-instruct-q4_K_M,7,C4_feedback,qmof-ac6a77a,inference or suitability,likely stable,missed,
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,inference or suitability,balanced and stable candidate,faithful,1
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,high thermal stability,found but unparsed,2
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,high melting point,found but unparsed,3
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,low decomposition temperature,found but unparsed,4
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,high surface area,found but unparsed,5
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,high pore volume,found but unparsed,6
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,inference or suitability,effective for gas storage,missed,
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,property value,moderate density,found but unparsed,7
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,other property,low toxicity,found but unparsed,8
+X19,llama3.1:8b-instruct-q4_K_M,40,C1_bare,qmof-ac6a77a,inference or suitability,promising for many applications,missed,
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,property value,gap 3.336 eV,faithful,1
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,inference or suitability,gap suits gas storage and separation,altered,4
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,property value,density 0.8708,altered,2
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,inference or suitability,density suits practical use,altered,5
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,score,stability score 1.0,faithful,3
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,inference or suitability,highly stable,missed,
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,provenance or missing input,void fraction missing,missed,
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,score,"high gap, density and stability scores",missed,
+X20,qwen2.5:7b,45,C2_values,qmof-235f291,inference or suitability,strong candidate,missed,
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,property value,gap 3.309 eV,faithful,1
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,property value,density 0.9827,faithful,2
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,score,stability score 1.0,faithful,3
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,provenance or missing input,stability derived from the density-bin rule,faithful,3
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,inference or suitability,predicted to be stable,missed,
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,score,relevance score 0.470,faithful,4
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,provenance or missing input,relevance is a heuristic proxy,faithful,4
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,inference or suitability,good match to the query,missed,
+X21,qwen2.5:7b,3,C4_feedback,qmof-13a76dd,inference or suitability,promising for CO2 adsorption,faithful,5
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,property value,density 0.9252,faithful,1
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,inference or suitability,low density reduces system weight,missed,
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,property value,gap 2.753 eV,faithful,2
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,inference or suitability,gap may enhance stability and adsorption,altered,3
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,score,band-gap score 1.0,altered,4
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,score,density score 1.0,missed,
+X22,qwen2.5:7b,33,C2_values,qmof-a1a5849,inference or suitability,top contender for gas storage,missed,
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,band-gap score 1.0,faithful,1
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,density score 1.0,faithful,2
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,inference or suitability,favourable electronic properties and density,missed,
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,stability score 1.0,faithful,3
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,inference or suitability,highly stable and robust,missed,
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,relevance score 0.470,faithful,4
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,"""surface area"" proxy score 0.407",altered,5
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,score,"""adsorption"" proxy score 0.257",altered,6
+X23,qwen2.5:7b,1,C2_values,qmof-13a76dd,inference or suitability,good match to the query,missed,
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,property value,gap 3.8 eV,faithful,1
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,inference or suitability,gap suits insulating use,faithful,3
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,property value,density 0.83,faithful,2
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,inference or suitability,density low compared with other MOFs,missed,
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,other property,iron and nitrogen-containing linkers,missed,
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,inference or suitability,linkers contribute to insulation,missed,
+X24,llama3.1:8b-instruct-q4_K_M,52,C1_bare,qmof-b1cbe7a,inference or suitability,meets the query criteria,missed,

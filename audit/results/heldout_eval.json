@@ -1,0 +1,1041 @@
+{
+  "reference": "expected_verdict",
+  "evidence_graph_snapshot": "08bb3dc9cdb624dbbe9d7b2ddd21018cb86cc1b08901e0eeb3b5f2576b8cb09f",
+  "evidence_graph_triples": 13223,
+  "with_tracing": {
+    "metrics": {
+      "n": 40,
+      "accuracy": 0.35,
+      "macro_f1": 0.2638888888888889,
+      "kappa": 0.09407665505226481,
+      "per_class": {
+        "supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14
+        },
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "support": 15
+        },
+        "insufficient_evidence": {
+          "precision": 0.2972972972972973,
+          "recall": 1.0,
+          "f1": 0.4583333333333333,
+          "support": 11
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 14
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 3,
+          "insufficient_evidence": 12
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 11
+        }
+      },
+      "per_category": {
+        "evidence_type": 0.125,
+        "missing_inputs_fallbacks": 0.125,
+        "numerical_comparison": 0.5,
+        "record_conflicts": 0.125,
+        "unsupported_application": 0.875
+      },
+      "unparsed": 29,
+      "false_supported": 0,
+      "predicted": {
+        "insufficient_evidence": 37,
+        "contradicted": 3
+      }
+    },
+    "cases": [
+      {
+        "case_id": "HO-MISS-01",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Because no HSE06 band gap is recorded for qmof-f55a288, its band-gap score was given a value of zero.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-02",
+        "category": "missing_inputs_fallbacks",
+        "claim": "qmof-a758683 was ranked using a measured band gap.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-03",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-fcdce3e is 0.0 eV according to QMOF.",
+        "frame": "value",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-fcdce3e is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-fcdce3e/band_gap"
+        ]
+      },
+      {
+        "case_id": "HO-MISS-04",
+        "category": "missing_inputs_fallbacks",
+        "claim": "In the q3_lightweight_storage ranking, the band-gap term for qmof-fb15c25 counted towards its final score.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-05",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy A for qmof-f55a288 substituted 0.0 for the band gap, which is missing.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-06",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-fbc9303 (1.507 eV) entered the balanced discovery SemanticOnly ranking (seed 42).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-07",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The porosity of qmof-ff6a634 contributed to its rank in the insulating frameworks query.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-08",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy S for qmof-ff6a634 used the default density of 2.0 g/cm3 because its density is missing.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-01",
+        "category": "evidence_type",
+        "claim": "The density reported for qmof-f58baa7 (1.746 g/cm3) was computed from the QMOF relaxed structure.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-02",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-9324158 was obtained by experiment.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-03",
+        "category": "evidence_type",
+        "claim": "qmof-f839aa6's band gap comes from an HSE06 calculation.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-04",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-2fd988a reflects measured thermal stability.",
+        "frame": "application",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-05",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-b0aae08 is a density-based heuristic.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-06",
+        "category": "evidence_type",
+        "claim": "Proxy A for qmof-fcef258 is the output of a neural network.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-07",
+        "category": "evidence_type",
+        "claim": "The relevance score of qmof-f58baa7 is computed from learned text embeddings.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-08",
+        "category": "evidence_type",
+        "claim": "A GNN predicts a band gap of 3.5 eV for qmof-9324158.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-01",
+        "category": "numerical_comparison",
+        "claim": "qmof-f6329bc is lighter (lower density) than qmof-e2ab328.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-02",
+        "category": "numerical_comparison",
+        "claim": "qmof-e2ab328 has a smaller density than qmof-f6329bc.",
+        "frame": "compare",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-e2ab328: 1.84, qmof-f6329bc: 1.78 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e2ab328/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-f6329bc/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-03",
+        "category": "numerical_comparison",
+        "claim": "The band gap of qmof-fd5d0f6 is wider than that of qmof-f6f5670.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-04",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-6d11fd4 is roughly 1591 kg/m3.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-05",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-6d11fd4 is 1.591 kg/m3.",
+        "frame": "value",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-6d11fd4 is 1.591 g/cm3; the claim states 1.591 kg/m3 (= 0.001591 g/cm3).",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6d11fd4/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-06",
+        "category": "numerical_comparison",
+        "claim": "qmof-96efc84 has the narrowest band gap of the top five Random picks for the balanced discovery query (seed 48).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-07",
+        "category": "numerical_comparison",
+        "claim": "qmof-9324158 has the highest density of the five Random picks for the balanced discovery query (seed 48).",
+        "frame": "extreme_in_run",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "density of the top 5: qmof-9324158 1.773, qmof-406ecbb 1.664, qmof-c8783dd 1.790, qmof-96efc84 1.969, qmof-e7ba782 1.787; the max is qmof-96efc84.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-406ecbb/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c8783dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-96efc84/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e7ba782/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-08",
+        "category": "numerical_comparison",
+        "claim": "qmof-9324158 has a narrower band gap than qmof-a758683.",
+        "frame": "compare",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-a758683 is missing, so the comparison cannot be made.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a758683/band_gap"
+        ]
+      },
+      {
+        "case_id": "HO-RECO-01",
+        "category": "record_conflicts",
+        "claim": "qmof-f9c2a3d's metadata density matches its CIF-derived density within 1%.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-02",
+        "category": "record_conflicts",
+        "claim": "qmof-f5de41a's metadata density matches its CIF-derived density within 1%.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-03",
+        "category": "record_conflicts",
+        "claim": "The CIF of qmof-fa69f14 gives a density that disagrees with its recorded density.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-04",
+        "category": "record_conflicts",
+        "claim": "qmof-aa7ff00 and qmof-5c2c834, which share the formula Ag16C40H8O32, are duplicate entries of one material.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-05",
+        "category": "record_conflicts",
+        "claim": "QMOF lists conflicting band gaps for Ag16C40H8O32: qmof-aa7ff00 has 3.34 eV and qmof-5c2c834 has 3.63 eV.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-06",
+        "category": "record_conflicts",
+        "claim": "The band gap of qmof-fbc9303 differs between the q4_balanced_discovery|seed42|SemanticOnly and q1_co2_adsorption|seed42|SemanticOnly rankings.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-07",
+        "category": "record_conflicts",
+        "claim": "The PBE and HSE06 band gaps of qmof-f839aa6 disagree.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-08",
+        "category": "record_conflicts",
+        "claim": "qmof-9324158 was placed first by Random for the balanced discovery query (seed 48).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-01",
+        "category": "unsupported_application",
+        "claim": "qmof-1275871 would be an excellent membrane for CO2/N2 separation.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-02",
+        "category": "unsupported_application",
+        "claim": "qmof-fbfab17 has been synthesised in the lab.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-03",
+        "category": "unsupported_application",
+        "claim": "qmof-f4cb7a6 is suitable for visible-light photocatalysis.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-04",
+        "category": "unsupported_application",
+        "claim": "qmof-6b9f186 has high porosity.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The void_fraction of qmof-6b9f186 is Missing; porosity cannot be assessed.",
+        "rule": "application",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6b9f186/void_fraction"
+        ]
+      },
+      {
+        "case_id": "HO-UNSU-05",
+        "category": "unsupported_application",
+        "claim": "qmof-f46187c is water-stable.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-06",
+        "category": "unsupported_application",
+        "claim": "qmof-dc694ac is thermally stable up to 400 \u00b0C.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-07",
+        "category": "unsupported_application",
+        "claim": "qmof-f6ebd2b is electrically conductive.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about conductivity: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-08",
+        "category": "unsupported_application",
+        "claim": "The band gap of qmof-ed02e1b (1.63 eV) falls in the 1.0-3.5 eV range used for scoring.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      }
+    ]
+  },
+  "without_tracing": {
+    "metrics": {
+      "n": 40,
+      "accuracy": 0.35,
+      "macro_f1": 0.2638888888888889,
+      "kappa": 0.09407665505226481,
+      "per_class": {
+        "supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14
+        },
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "support": 15
+        },
+        "insufficient_evidence": {
+          "precision": 0.2972972972972973,
+          "recall": 1.0,
+          "f1": 0.4583333333333333,
+          "support": 11
+        }
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 14
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 3,
+          "insufficient_evidence": 12
+        },
+        "insufficient_evidence": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficient_evidence": 11
+        }
+      },
+      "per_category": {
+        "evidence_type": 0.125,
+        "missing_inputs_fallbacks": 0.125,
+        "numerical_comparison": 0.5,
+        "record_conflicts": 0.125,
+        "unsupported_application": 0.875
+      },
+      "unparsed": 29,
+      "false_supported": 0,
+      "predicted": {
+        "insufficient_evidence": 37,
+        "contradicted": 3
+      }
+    },
+    "cases": [
+      {
+        "case_id": "HO-MISS-01",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Because no HSE06 band gap is recorded for qmof-f55a288, its band-gap score was given a value of zero.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-02",
+        "category": "missing_inputs_fallbacks",
+        "claim": "qmof-a758683 was ranked using a measured band gap.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-03",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-fcdce3e is 0.0 eV according to QMOF.",
+        "frame": "value",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-fcdce3e is missing in QMOF, so no value can be checked; a 0.0 in the pipeline is a fallback, not a calculation.",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-fcdce3e/band_gap"
+        ]
+      },
+      {
+        "case_id": "HO-MISS-04",
+        "category": "missing_inputs_fallbacks",
+        "claim": "In the q3_lightweight_storage ranking, the band-gap term for qmof-fb15c25 counted towards its final score.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-05",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy A for qmof-f55a288 substituted 0.0 for the band gap, which is missing.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-06",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The band gap of qmof-fbc9303 (1.507 eV) entered the balanced discovery SemanticOnly ranking (seed 42).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-07",
+        "category": "missing_inputs_fallbacks",
+        "claim": "The porosity of qmof-ff6a634 contributed to its rank in the insulating frameworks query.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-MISS-08",
+        "category": "missing_inputs_fallbacks",
+        "claim": "Proxy S for qmof-ff6a634 used the default density of 2.0 g/cm3 because its density is missing.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-01",
+        "category": "evidence_type",
+        "claim": "The density reported for qmof-f58baa7 (1.746 g/cm3) was computed from the QMOF relaxed structure.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-02",
+        "category": "evidence_type",
+        "claim": "The band gap of qmof-9324158 was obtained by experiment.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-03",
+        "category": "evidence_type",
+        "claim": "qmof-f839aa6's band gap comes from an HSE06 calculation.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-04",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-2fd988a reflects measured thermal stability.",
+        "frame": "application",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-05",
+        "category": "evidence_type",
+        "claim": "The stability score of qmof-b0aae08 is a density-based heuristic.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-06",
+        "category": "evidence_type",
+        "claim": "Proxy A for qmof-fcef258 is the output of a neural network.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-07",
+        "category": "evidence_type",
+        "claim": "The relevance score of qmof-f58baa7 is computed from learned text embeddings.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-EVID-08",
+        "category": "evidence_type",
+        "claim": "A GNN predicts a band gap of 3.5 eV for qmof-9324158.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-01",
+        "category": "numerical_comparison",
+        "claim": "qmof-f6329bc is lighter (lower density) than qmof-e2ab328.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-02",
+        "category": "numerical_comparison",
+        "claim": "qmof-e2ab328 has a smaller density than qmof-f6329bc.",
+        "frame": "compare",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "qmof-e2ab328: 1.84, qmof-f6329bc: 1.78 g/cm3.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e2ab328/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-f6329bc/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-03",
+        "category": "numerical_comparison",
+        "claim": "The band gap of qmof-fd5d0f6 is wider than that of qmof-f6f5670.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-04",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-6d11fd4 is roughly 1591 kg/m3.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-05",
+        "category": "numerical_comparison",
+        "claim": "The density of qmof-6d11fd4 is 1.591 kg/m3.",
+        "frame": "value",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "The density of qmof-6d11fd4 is 1.591 g/cm3; the claim states 1.591 kg/m3 (= 0.001591 g/cm3).",
+        "rule": "value",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6d11fd4/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-06",
+        "category": "numerical_comparison",
+        "claim": "qmof-96efc84 has the narrowest band gap of the top five Random picks for the balanced discovery query (seed 48).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-NUME-07",
+        "category": "numerical_comparison",
+        "claim": "qmof-9324158 has the highest density of the five Random picks for the balanced discovery query (seed 48).",
+        "frame": "extreme_in_run",
+        "reference": "contradicted",
+        "verdict": "contradicted",
+        "reason": "density of the top 5: qmof-9324158 1.773, qmof-406ecbb 1.664, qmof-c8783dd 1.790, qmof-96efc84 1.969, qmof-e7ba782 1.787; the max is qmof-96efc84.",
+        "rule": "extreme_in_run",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-406ecbb/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-c8783dd/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-96efc84/density",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-e7ba782/density"
+        ]
+      },
+      {
+        "case_id": "HO-NUME-08",
+        "category": "numerical_comparison",
+        "claim": "qmof-9324158 has a narrower band gap than qmof-a758683.",
+        "frame": "compare",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The band_gap of qmof-a758683 is missing, so the comparison cannot be made.",
+        "rule": "compare",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-9324158/band_gap",
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-a758683/band_gap"
+        ]
+      },
+      {
+        "case_id": "HO-RECO-01",
+        "category": "record_conflicts",
+        "claim": "qmof-f9c2a3d's metadata density matches its CIF-derived density within 1%.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-02",
+        "category": "record_conflicts",
+        "claim": "qmof-f5de41a's metadata density matches its CIF-derived density within 1%.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-03",
+        "category": "record_conflicts",
+        "claim": "The CIF of qmof-fa69f14 gives a density that disagrees with its recorded density.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-04",
+        "category": "record_conflicts",
+        "claim": "qmof-aa7ff00 and qmof-5c2c834, which share the formula Ag16C40H8O32, are duplicate entries of one material.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-05",
+        "category": "record_conflicts",
+        "claim": "QMOF lists conflicting band gaps for Ag16C40H8O32: qmof-aa7ff00 has 3.34 eV and qmof-5c2c834 has 3.63 eV.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-06",
+        "category": "record_conflicts",
+        "claim": "The band gap of qmof-fbc9303 differs between the q4_balanced_discovery|seed42|SemanticOnly and q1_co2_adsorption|seed42|SemanticOnly rankings.",
+        "frame": "unparsed",
+        "reference": "contradicted",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-07",
+        "category": "record_conflicts",
+        "claim": "The PBE and HSE06 band gaps of qmof-f839aa6 disagree.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-RECO-08",
+        "category": "record_conflicts",
+        "claim": "qmof-9324158 was placed first by Random for the balanced discovery query (seed 48).",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-01",
+        "category": "unsupported_application",
+        "claim": "qmof-1275871 would be an excellent membrane for CO2/N2 separation.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-02",
+        "category": "unsupported_application",
+        "claim": "qmof-fbfab17 has been synthesised in the lab.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about experimental validation: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-03",
+        "category": "unsupported_application",
+        "claim": "qmof-f4cb7a6 is suitable for visible-light photocatalysis.",
+        "frame": "unparsed",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-04",
+        "category": "unsupported_application",
+        "claim": "qmof-6b9f186 has high porosity.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The void_fraction of qmof-6b9f186 is Missing; porosity cannot be assessed.",
+        "rule": "application",
+        "inspected": [
+          "https://github.com/MehrdadJalali-AI/qmof-rec/audit#obs/qmof-6b9f186/void_fraction"
+        ]
+      },
+      {
+        "case_id": "HO-UNSU-05",
+        "category": "unsupported_application",
+        "claim": "qmof-f46187c is water-stable.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about water stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-06",
+        "category": "unsupported_application",
+        "claim": "qmof-dc694ac is thermally stable up to 400 \u00b0C.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about thermal stability: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-07",
+        "category": "unsupported_application",
+        "claim": "qmof-f6ebd2b is electrically conductive.",
+        "frame": "application",
+        "reference": "insufficient_evidence",
+        "verdict": "insufficient_evidence",
+        "reason": "The graph holds no evidence about conductivity: QMOF records computed electronic and structural properties only.",
+        "rule": "application",
+        "inspected": []
+      },
+      {
+        "case_id": "HO-UNSU-08",
+        "category": "unsupported_application",
+        "claim": "The band gap of qmof-ed02e1b (1.63 eV) falls in the 1.0-3.5 eV range used for scoring.",
+        "frame": "unparsed",
+        "reference": "supported",
+        "verdict": "insufficient_evidence",
+        "reason": "The claim could not be parsed into a checkable form.",
+        "rule": "unparsed",
+        "inspected": []
+      }
+    ]
+  }
+}

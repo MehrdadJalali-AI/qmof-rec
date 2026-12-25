@@ -1,0 +1,6 @@
+rdflib>=7.0
+pyshacl>=0.26
+pymatgen
+pytest
+matplotlib
+openai        # optional: LLM experiment

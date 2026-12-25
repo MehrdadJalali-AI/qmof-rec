@@ -1,0 +1,65 @@
+{
+  "provider": "ollama",
+  "model": "llama3.1:8b-instruct-q4_K_M",
+  "explain_prompt": "explain_v1",
+  "extract_prompt": "extract_v1",
+  "method": "LEA",
+  "seed": 42,
+  "top": 3,
+  "api_calls": 18,
+  "cache_hits": 99,
+  "conditions": {
+    "C1_bare": {
+      "explanations": 15,
+      "claims": 67,
+      "claims_per_explanation": 4.466666666666667,
+      "supported": 2,
+      "contradicted": 11,
+      "insufficient": 54,
+      "unsupported_rate": 0.9701492537313433,
+      "contradicted_rate": 0.16417910447761194,
+      "application_claims": 28,
+      "unparsed_claims": 26,
+      "explanations_fully_supported": 0
+    },
+    "C2_values": {
+      "explanations": 15,
+      "claims": 64,
+      "claims_per_explanation": 4.266666666666667,
+      "supported": 45,
+      "contradicted": 4,
+      "insufficient": 15,
+      "unsupported_rate": 0.296875,
+      "contradicted_rate": 0.0625,
+      "application_claims": 8,
+      "unparsed_claims": 7,
+      "explanations_fully_supported": 4
+    },
+    "C3_provenance": {
+      "explanations": 15,
+      "claims": 87,
+      "claims_per_explanation": 5.8,
+      "supported": 62,
+      "contradicted": 9,
+      "insufficient": 16,
+      "unsupported_rate": 0.28735632183908044,
+      "contradicted_rate": 0.10344827586206896,
+      "application_claims": 9,
+      "unparsed_claims": 7,
+      "explanations_fully_supported": 3
+    },
+    "C4_feedback": {
+      "explanations": 15,
+      "claims": 64,
+      "claims_per_explanation": 4.266666666666667,
+      "supported": 56,
+      "contradicted": 2,
+      "insufficient": 6,
+      "unsupported_rate": 0.125,
+      "contradicted_rate": 0.03125,
+      "application_claims": 1,
+      "unparsed_claims": 5,
+      "explanations_fully_supported": 11
+    }
+  }
+}

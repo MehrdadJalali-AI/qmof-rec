@@ -1,0 +1,571 @@
+{
+ "missing_gap": {
+  "misleading_row_vs_values_both": {
+   "a": [
+    14,
+    60
+   ],
+   "b": [
+    0,
+    60
+   ],
+   "materials": 30,
+   "materials_with_difference": 12,
+   "difference_points": 23.333333333333332,
+   "ci95": [
+    13.333333333333334,
+    35.0
+   ],
+   "p_sign_flip": 0.00048828125
+  },
+  "misleading_row_vs_provenance_both": {
+   "a": [
+    14,
+    60
+   ],
+   "b": [
+    0,
+    60
+   ],
+   "materials": 30,
+   "materials_with_difference": 12,
+   "difference_points": 23.333333333333332,
+   "ci95": [
+    13.333333333333334,
+    35.0
+   ],
+   "p_sign_flip": 0.00048828125
+  },
+  "disclosed_provenance_vs_values_both": {
+   "a": [
+    15,
+    60
+   ],
+   "b": [
+    9,
+    60
+   ],
+   "materials": 30,
+   "materials_with_difference": 17,
+   "difference_points": 10.0,
+   "ci95": [
+    -5.0,
+    25.0
+   ],
+   "p_sign_flip": 0.265655517578125
+  },
+  "misleading_row_vs_values_llama": {
+   "a": [
+    5,
+    30
+   ],
+   "b": [
+    0,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 5,
+   "difference_points": 16.666666666666668,
+   "ci95": [
+    6.666666666666667,
+    30.0
+   ],
+   "p_sign_flip": 0.0625
+  },
+  "misleading_row_vs_provenance_llama": {
+   "a": [
+    5,
+    30
+   ],
+   "b": [
+    0,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 5,
+   "difference_points": 16.666666666666668,
+   "ci95": [
+    6.666666666666667,
+    30.0
+   ],
+   "p_sign_flip": 0.0625
+  },
+  "disclosed_provenance_vs_values_llama": {
+   "a": [
+    1,
+    30
+   ],
+   "b": [
+    0,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 1,
+   "difference_points": 3.3333333333333335,
+   "ci95": [
+    0.0,
+    10.0
+   ],
+   "p_sign_flip": 1.0
+  },
+  "misleading_row_vs_values_qwen": {
+   "a": [
+    9,
+    30
+   ],
+   "b": [
+    0,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 9,
+   "difference_points": 30.0,
+   "ci95": [
+    13.333333333333334,
+    46.666666666666664
+   ],
+   "p_sign_flip": 0.00390625
+  },
+  "misleading_row_vs_provenance_qwen": {
+   "a": [
+    9,
+    30
+   ],
+   "b": [
+    0,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 9,
+   "difference_points": 30.0,
+   "ci95": [
+    13.333333333333334,
+    46.666666666666664
+   ],
+   "p_sign_flip": 0.00390625
+  },
+  "disclosed_provenance_vs_values_qwen": {
+   "a": [
+    14,
+    30
+   ],
+   "b": [
+    9,
+    30
+   ],
+   "materials": 30,
+   "materials_with_difference": 17,
+   "difference_points": 16.666666666666668,
+   "ci95": [
+    -10.0,
+    43.333333333333336
+   ],
+   "p_sign_flip": 0.332305908203125
+  },
+  "misleading_row_vs_values_both_certain_only": {
+   "a": [
+    5,
+    60
+   ],
+   "b": [
+    0,
+    60
+   ],
+   "materials": 30,
+   "materials_with_difference": 5,
+   "difference_points": 8.333333333333334,
+   "ci95": [
+    1.6666666666666667,
+    15.0
+   ],
+   "p_sign_flip": 0.0625
+  }
+ },
+ "llama3.1": {
+  "materials": 8,
+  "C2_values-C1_bare|recommendation": {
+   "difference": -67.32742537313433,
+   "ci95": [
+    -80.64516129032258,
+    -51.76651305683564
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C3_provenance-C2_values|recommendation": {
+   "difference": -0.9518678160919549,
+   "ci95": [
+    -13.36405529953917,
+    10.634328358208954
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C4_feedback-C3_provenance|recommendation": {
+   "difference": -16.235632183908045,
+   "ci95": [
+    -27.44939271255061,
+    -4.182582123758593
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C1_bare|recommendation": {
+   "share": 97.01492537313433,
+   "ci95": [
+    90.0,
+    100.0
+   ]
+  },
+  "C2_values|recommendation": {
+   "share": 29.6875,
+   "ci95": [
+    18.96551724137931,
+    39.705882352941174
+   ]
+  },
+  "C3_provenance|recommendation": {
+   "share": 28.735632183908045,
+   "ci95": [
+    18.6046511627907,
+    37.89473684210526
+   ]
+  },
+  "C4_feedback|recommendation": {
+   "share": 12.5,
+   "ci95": [
+    1.639344262295082,
+    27.397260273972602
+   ]
+  },
+  "C2_values-C1_bare|material": {
+   "difference": -67.32742537313433,
+   "ci95": [
+    -79.76190476190476,
+    -42.05980066445183
+   ],
+   "clusters": 8,
+   "p_exact": 0.015625
+  },
+  "C3_provenance-C2_values|material": {
+   "difference": -0.9518678160919549,
+   "ci95": [
+    -19.250253292806487,
+    10.911854103343462
+   ],
+   "clusters": 8,
+   "p_exact": 0.921875
+  },
+  "C4_feedback-C3_provenance|material": {
+   "difference": -16.235632183908045,
+   "ci95": [
+    -28.293650793650798,
+    -2.3779724655819834
+   ],
+   "clusters": 8,
+   "p_exact": 0.078125
+  },
+  "C1_bare|material": {
+   "share": 97.01492537313433,
+   "ci95": [
+    86.04651162790698,
+    100.0
+   ]
+  },
+  "C2_values|material": {
+   "share": 29.6875,
+   "ci95": [
+    20.0,
+    46.51162790697674
+   ]
+  },
+  "C3_provenance|material": {
+   "share": 28.735632183908045,
+   "ci95": [
+    18.0327868852459,
+    39.784946236559136
+   ]
+  },
+  "C4_feedback|material": {
+   "share": 12.5,
+   "ci95": [
+    1.3888888888888888,
+    31.48148148148148
+   ]
+  }
+ },
+ "qwen2.5": {
+  "materials": 8,
+  "C2_values-C1_bare|recommendation": {
+   "difference": -65.47619047619048,
+   "ci95": [
+    -77.41935483870968,
+    -52.38095238095238
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C3_provenance-C2_values|recommendation": {
+   "difference": 11.904761904761905,
+   "ci95": [
+    -4.302925989672971,
+    26.89873417721519
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C4_feedback-C3_provenance|recommendation": {
+   "difference": -5.0,
+   "ci95": [
+    -18.61751152073733,
+    8.04953560371517
+   ],
+   "clusters": 15,
+   "p_exact": null
+  },
+  "C1_bare|recommendation": {
+   "share": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ]
+  },
+  "C2_values|recommendation": {
+   "share": 34.523809523809526,
+   "ci95": [
+    22.580645161290324,
+    47.61904761904762
+   ]
+  },
+  "C3_provenance|recommendation": {
+   "share": 46.42857142857143,
+   "ci95": [
+    37.07865168539326,
+    55.42168674698795
+   ]
+  },
+  "C4_feedback|recommendation": {
+   "share": 41.42857142857143,
+   "ci95": [
+    28.985507246376812,
+    52.94117647058823
+   ]
+  },
+  "C2_values-C1_bare|material": {
+   "difference": -65.47619047619048,
+   "ci95": [
+    -81.81818181818181,
+    -55.08474576271186
+   ],
+   "clusters": 8,
+   "p_exact": 0.0078125
+  },
+  "C3_provenance-C2_values|material": {
+   "difference": 11.904761904761905,
+   "ci95": [
+    -0.6060606060606091,
+    31.32861635220126
+   ],
+   "clusters": 8,
+   "p_exact": 0.1484375
+  },
+  "C4_feedback-C3_provenance|material": {
+   "difference": -5.0,
+   "ci95": [
+    -14.120126448893572,
+    4.015151515151516
+   ],
+   "clusters": 8,
+   "p_exact": 0.375
+  },
+  "C1_bare|material": {
+   "share": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ]
+  },
+  "C2_values|material": {
+   "share": 34.523809523809526,
+   "ci95": [
+    18.181818181818183,
+    44.91525423728814
+   ]
+  },
+  "C3_provenance|material": {
+   "share": 46.42857142857143,
+   "ci95": [
+    36.36363636363637,
+    55.55555555555556
+   ]
+  },
+  "C4_feedback|material": {
+   "share": 41.42857142857143,
+   "ci95": [
+    34.146341463414636,
+    47.82608695652174
+   ]
+  }
+ },
+ "extraction": {
+  "explanations": 24,
+  "statements": 190,
+  "claims": 117,
+  "status": {
+   "faithful": 72,
+   "missed": 76,
+   "altered": 22,
+   "found but unparsed": 20
+  },
+  "claim_codes": {
+   "faithful": 70,
+   "altered": 20,
+   "not a claim": 3,
+   "unparsed": 20,
+   "invented value": 1,
+   "duplicate": 3
+  },
+  "by_type": {
+   "inference or suitability": {
+    "missed": 59,
+    "altered": 8,
+    "faithful": 10,
+    "found but unparsed": 5
+   },
+   "other property": {
+    "found but unparsed": 10,
+    "missed": 1
+   },
+   "property value": {
+    "faithful": 34,
+    "altered": 3,
+    "found but unparsed": 1
+   },
+   "provenance or missing input": {
+    "missed": 9,
+    "faithful": 4,
+    "found but unparsed": 1
+   },
+   "rank": {
+    "faithful": 1,
+    "missed": 1
+   },
+   "score": {
+    "altered": 11,
+    "faithful": 23,
+    "missed": 6,
+    "found but unparsed": 3
+   }
+  },
+  "by_writer": {
+   "llama3.1:8b-instruct-q4_K_M": {
+    "statements": {
+     "faithful": 37,
+     "missed": 44,
+     "altered": 7,
+     "found but unparsed": 13
+    },
+    "claims": {
+     "faithful": 37,
+     "altered": 6,
+     "unparsed": 13,
+     "not a claim": 1
+    }
+   },
+   "qwen2.5:7b": {
+    "statements": {
+     "faithful": 35,
+     "altered": 15,
+     "missed": 32,
+     "found but unparsed": 7
+    },
+    "claims": {
+     "faithful": 33,
+     "altered": 14,
+     "not a claim": 2,
+     "invented value": 1,
+     "unparsed": 7,
+     "duplicate": 3
+    }
+   }
+  },
+  "by_condition": {
+   "C1_bare": {
+    "statements": {
+     "faithful": 10,
+     "missed": 11,
+     "found but unparsed": 14,
+     "altered": 3
+    },
+    "claims": {
+     "faithful": 10,
+     "unparsed": 14,
+     "altered": 2,
+     "invented value": 1,
+     "duplicate": 2
+    }
+   },
+   "C2_values": {
+    "statements": {
+     "faithful": 17,
+     "missed": 20,
+     "altered": 9
+    },
+    "claims": {
+     "faithful": 17,
+     "altered": 9,
+     "duplicate": 1
+    }
+   },
+   "C3_provenance": {
+    "statements": {
+     "faithful": 20,
+     "missed": 26,
+     "altered": 9,
+     "found but unparsed": 5
+    },
+    "claims": {
+     "faithful": 20,
+     "altered": 8,
+     "not a claim": 3,
+     "unparsed": 5
+    }
+   },
+   "C4_feedback": {
+    "statements": {
+     "faithful": 25,
+     "missed": 19,
+     "altered": 1,
+     "found but unparsed": 1
+    },
+    "claims": {
+     "faithful": 23,
+     "altered": 1,
+     "unparsed": 1
+    }
+   }
+  },
+  "recall": [
+   37.89473684210526,
+   [
+    31.28491620111732,
+    45.08670520231214
+   ]
+  ],
+  "precision": [
+   59.82905982905983,
+   [
+    47.58064516129032,
+    72.56637168141593
+   ]
+  ],
+  "contradicted_not_faithful": [
+   7,
+   10
+  ],
+  "supported_not_faithful": [
+   6,
+   63
+  ]
+ }
+}
